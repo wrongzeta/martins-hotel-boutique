@@ -1,0 +1,205 @@
+/* ============================================================
+   Martin's Hotel Boutique — hoja de estilos única
+   1. Tokens · 2. Base · 3. Componentes · 4. Secciones · 5. Breakpoints
+   Mobile-first: todo lo base es móvil; los media queries solo amplían.
+   ============================================================ */
+
+:root{
+  --arena:#F7F0E7; --arena-2:#EFE1D0; --tinta:#241C18; --tinta-2:#4A3C33;
+  --terracota:#B8542F; --terracota-osc:#96401F; --oro:#C39A5F; --verde:#3C4A3E;
+  --blanco:#FFFDFA; --linea:#E2D3C1; --radio:18px;
+  --sombra:0 18px 40px -24px rgba(36,28,24,.45); --contenedor:1180px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;background:var(--arena);color:var(--tinta);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.12;letter-spacing:-.01em;margin:0}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block;height:auto}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px;border-radius:4px}
+
+.contenedor{width:100%;max-width:var(--contenedor);margin:0 auto;padding:0 20px}
+.seccion{padding:64px 0}
+.salto{position:absolute;left:-9999px;top:0;background:var(--blanco);color:var(--tinta);padding:10px 16px;z-index:99}
+.salto:focus{left:8px;top:8px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terracota)}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
+.titulo-seccion{font-size:clamp(1.9rem,5.2vw,2.9rem);margin-bottom:14px}
+.sub-titulo{font-size:1.35rem;margin:40px 0 16px}
+.bajada{color:var(--tinta-2);max-width:56ch}
+
+.logo{height:120px;width:auto}
+.sitio-pie .logo{height:80px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;transition:background .2s ease,transform .2s ease,color .2s ease}
+.btn--primario{background:var(--terracota);color:#fff}
+.btn--primario:hover{background:var(--terracota-osc)}
+.btn--fantasma{border-color:var(--linea);color:var(--tinta)}
+.btn--fantasma:hover{background:var(--arena-2)}
+.btn--wa{background:var(--verde);color:#fff}
+.btn--wa:hover{background:#2C3830}
+
+.chip{font-size:.76rem;font-weight:600;letter-spacing:.04em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:7px 12px;border-radius:999px}
+
+.sitio-header{position:sticky;top:0;z-index:60;background:rgba(247,240,231,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea);transition:box-shadow .2s ease}
+.sitio-header.pegado{box-shadow:0 8px 24px -18px rgba(36,28,24,.6)}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-size:1.06rem;font-weight:600;line-height:1.1}
+.marca small{display:block;font-family:Inter,sans-serif;font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terracota)}
+.sol{width:30px;height:30px;border-radius:50%;flex:0 0 auto;background:radial-gradient(circle at 50% 55%,var(--oro),var(--terracota))}
+
+.nav{display:none}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--tinta-2);padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--terracota);border-color:currentColor}
+
+.acciones{display:flex;align-items:center;gap:10px}
+.hamburguesa{width:44px;height:44px;border:1px solid var(--linea);border-radius:12px;background:var(--blanco);display:grid;place-items:center;gap:4px;cursor:pointer}
+.hamburguesa i{display:block;width:18px;height:2px;background:var(--tinta);transition:transform .2s ease,opacity .2s ease}
+.hamburguesa[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hamburguesa[aria-expanded="true"] i:nth-child(2){opacity:0}
+.hamburguesa[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+.panel{display:none;background:var(--blanco);border-top:1px solid var(--linea)}
+.panel.abierto{display:block}
+.panel ul{list-style:none;margin:0;padding:8px 20px 18px}
+.panel a{display:block;padding:13px 0;text-decoration:none;font-weight:500;border-bottom:1px solid var(--linea)}
+
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
+/* TODO: reemplazar el degradado por: background:url("../img/hero-terraza.jpg") center/cover no-repeat; */
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,13,.58),rgba(24,17,13,.32) 45%,rgba(24,17,13,.82))}
+.hero-in{position:relative;z-index:2;padding:56px 0 40px}
+.hero .eyebrow{color:#F2D3BE}
+.hero h1{font-size:clamp(2.3rem,8.5vw,4.2rem);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.28)}
+.hero-texto > p:not(.eyebrow){max-width:46ch;color:#F4E7DC;margin-top:16px}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+
+.reserva{margin-top:30px;background:var(--blanco);color:var(--tinta);border-radius:var(--radio);padding:20px;box-shadow:var(--sombra)}
+.reserva h2{font-size:1.2rem;margin-bottom:4px}
+.reserva .mini{font-size:.8rem;color:var(--tinta-2);margin-bottom:14px}
+.campos{display:grid;gap:12px}
+.campo{display:grid;gap:6px}
+.campo label{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2)}
+.campo input,.campo select{width:100%;padding:12px;border:1px solid var(--linea);border-radius:12px;background:#fff;font:inherit;font-size:.92rem;color:var(--tinta)}
+.campo input:focus,.campo select:focus{outline:2px solid var(--oro);outline-offset:1px;border-color:var(--oro)}
+.reserva .btn{width:100%;margin-top:14px}
+.aviso{font-size:.72rem;color:var(--tinta-2);margin-top:10px;text-align:center}
+.aviso.error{color:#A33B22;font-weight:600}
+
+.habitaciones{background:var(--blanco)}
+.rejilla{display:grid;gap:22px;margin-top:34px}
+.tarjeta{display:flex;flex-direction:column;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.tarjeta:hover{transform:translateY(-3px);box-shadow:var(--sombra)}
+.media{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--arena-2)}
+.media img{width:100%;height:100%;object-fit:cover}
+.etiqueta{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:6px}
+.cuerpo{display:flex;flex-direction:column;gap:10px;padding:18px;flex:1}
+.cuerpo h3{font-size:1.22rem}
+.cuerpo .desc{font-size:.9rem;color:var(--tinta-2)}
+.lista{display:grid;gap:6px;list-style:none;margin:0;padding:0;font-size:.86rem;color:var(--tinta-2)}
+.lista li{display:flex;gap:8px}
+.lista li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:.55em;border-radius:50%;background:var(--oro)}
+.precio{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--linea)}
+.precio b{font-family:Fraunces,serif;font-size:1.28rem}
+.precio small{font-size:.72rem;color:var(--tinta-2)}
+.precio a{font-size:.82rem;font-weight:700;color:var(--terracota);text-decoration:none;border-bottom:1px solid currentColor}
+
+.piscina{background:var(--tinta);color:#fff}
+.piscina .bajada{color:#D9C9BB}
+.piscina .eyebrow{color:var(--oro)}
+.galeria{display:grid;gap:12px;margin-top:30px}
+.galeria figure{position:relative;margin:0;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#2A211C}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;inset:auto 0 0 0;padding:14px;font-size:.82rem;font-weight:600;background:linear-gradient(transparent,rgba(15,10,8,.85))}
+
+.servicios{background:var(--arena-2)}
+.tabla-envoltura{margin-top:28px;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;background:var(--blanco)}
+.tarifas-tabla{width:100%;border-collapse:collapse;font-size:.9rem}
+.tarifas-tabla thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tarifas-tabla tr{display:block;padding:6px 0;border-bottom:1px solid var(--linea)}
+.tarifas-tabla tr:last-child{border-bottom:0}
+.tarifas-tabla th[scope="rowgroup"]{display:block;padding:10px 16px;background:var(--arena-2);color:var(--terracota-osc);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;text-align:left}
+.tarifas-tabla th[scope="row"],.tarifas-tabla td{display:flex;justify-content:space-between;gap:14px;padding:9px 16px;text-align:right;font-weight:400}
+.tarifas-tabla th[scope="row"]{text-align:left;font-weight:600;font-size:.9rem;color:var(--tinta)}
+.tarifas-tabla td::before{content:attr(data-label);flex:0 0 auto;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2);text-align:left}
+.tarifas-tabla td b{font-family:Fraunces,serif;font-size:1rem}
+
+.notas{display:grid;gap:6px;margin-top:14px;font-size:.78rem;color:var(--tinta-2)}
+.serv{background:var(--blanco);border:1px solid #E0CDB6;border-radius:14px;padding:18px}
+.serv h3{font-size:1.05rem;margin-bottom:6px}
+.serv p{font-size:.85rem;color:var(--tinta-2)}
+.serv .val{display:block;margin-top:10px;font-family:Fraunces,serif;font-size:1.15rem;color:var(--terracota)}
+
+.pago{display:grid;gap:12px;margin-top:26px;padding:20px;background:var(--blanco);border:1px solid var(--linea);border-left:4px solid var(--terracota);border-radius:14px}
+.pago h3{font-size:1.1rem}
+.pago ul{margin:0;padding-left:18px;font-size:.88rem;color:var(--tinta-2)}
+.medios{display:flex;flex-wrap:wrap;gap:8px}
+.medios span{font-size:.74rem;font-weight:700;border:1px solid var(--linea);border-radius:8px;padding:6px 10px;color:var(--tinta-2)}
+
+.ubicacion{background:var(--blanco)}
+.ubic-grid{display:grid;gap:26px;margin-top:30px}
+.dir{display:grid;gap:14px;font-size:.94rem;color:var(--tinta-2)}
+.dir strong{display:block;margin-bottom:2px;color:var(--tinta);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.dir a{color:var(--terracota);font-weight:600}
+.dir .btn{margin-top:6px;justify-self:start}
+.mapa{display:grid;place-items:center;aspect-ratio:4/3;padding:20px;text-align:center;font-size:.8rem;color:#7A6450;border:1px solid var(--linea);border-radius:var(--radio);background:repeating-linear-gradient(45deg,#EDE2D3,#EDE2D3 12px,#E6D8C6 12px,#E6D8C6 24px)}
+.mapa iframe{width:100%;height:100%;border:0;border-radius:var(--radio)}
+
+.sitio-pie{background:var(--tinta);color:#C9B9AC;padding:48px 0 26px;font-size:.88rem}
+.sitio-pie .marca{color:#fff;margin-bottom:14px}
+.sitio-pie .marca small{color:var(--oro)}
+.sitio-pie p + p{margin-top:8px}
+.pie-grid{display:grid;gap:28px}
+.sitio-pie h4{font-size:.95rem;margin-bottom:10px;color:#fff}
+.sitio-pie ul{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.sitio-pie a{text-decoration:none}
+.sitio-pie a:hover{color:#fff}
+.legal{display:grid;gap:6px;margin-top:32px;padding-top:18px;border-top:1px solid #3B302A;font-size:.76rem}
+
+.revelar{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.revelar.visible{opacity:1;transform:none}
+
+@media (min-width:700px){
+  .seccion{padding:88px 0}
+  .rejilla{grid-template-columns:repeat(2,1fr)}
+  .campos{grid-template-columns:1fr 1fr}
+  .galeria{grid-template-columns:repeat(3,1fr)}
+  .galeria figure{aspect-ratio:3/4}
+  .ubic-grid{grid-template-columns:1fr 1fr;align-items:start}
+  .mapa{aspect-ratio:1/1}
+  .pie-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .tarifas-tabla thead{position:static;width:auto;height:auto;clip:auto}
+  .tarifas-tabla thead th{background:var(--tinta);color:#fff;padding:14px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;text-align:left}
+  .tarifas-tabla tbody{display:table-row-group}
+  .tarifas-tabla tr{display:table-row}
+  .tarifas-tabla th,.tarifas-tabla td{display:table-cell;padding:12px 14px;text-align:left}
+  .tarifas-tabla td{text-align:right;font-variant-numeric:tabular-nums}
+  .tarifas-tabla td::before{display:none}
+  .tarifas-tabla tbody tr:nth-child(even) td{background:#FBF5EE}
+}
+
+@media (min-width:960px){
+  .nav{display:block}
+  .hamburguesa{display:none}
+  .panel{display:none !important}
+  .hero-in{padding:86px 0 64px}
+  .hero-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+  .reserva{margin-top:0}
+  .rejilla--3{grid-template-columns:repeat(3,1fr)}
+  .servicios .rejilla{grid-template-columns:repeat(3,1fr)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  .revelar{opacity:1;transform:none}
+}

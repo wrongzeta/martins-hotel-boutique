@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Martin's Hotel Boutique | Flandes, Tolima — Piscina en terraza</title>
+  <meta name="description" content="Hotel boutique en Flandes, Tolima: habitaciones con aire acondicionado, piscina en terraza y bar. A menos de 100 km de Bogotá. Tarifas con IVA y desayuno incluidos.">
+  <meta name="theme-color" content="#241C18">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Martin's Hotel Boutique">
+  <meta property="og:title" content="Martin's Hotel Boutique — Flandes, Tolima">
+  <meta property="og:description" content="Descanso fresco, piscina en terraza y bar. Tarifas claras con desayuno incluido.">
+  <meta property="og:image" content="./assets/img/og-portada.jpg"><!-- TODO: 1200x630 -->
+  <meta property="og:url" content="https://www.martinshotelboutique.com/"><!-- TODO: dominio GoDaddy -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'self' https://wa.me;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <!-- TODO: favicon en ./assets/img/favicon.svg -->
+</head>
+<body>
+  <a class="salto" href="#contenido">Ir al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sitio-header">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio">
+        <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="168" height="44">
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#habitaciones">Habitaciones</a></li>
+          <li><a href="#piscina">Piscina y Bar</a></li>
+          <li><a href="#tarifas">Tarifas</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+      <div class="acciones">
+        <a class="btn btn--primario" href="#reserva">Reservar</a>
+        <button class="hamburguesa" type="button" aria-expanded="false" aria-controls="panel-movil" aria-label="Abrir menú">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+    <div class="panel" id="panel-movil">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#piscina">Piscina y Bar</a></li>
+        <li><a href="#tarifas">Tarifas</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <!-- TODO: imagen de fondo real en CSS (.hero) → ./assets/img/hero-terraza.jpg (1600x1200, <350 KB) -->
+    <section class="hero" id="inicio">
+      <div class="contenedor hero-in">
+        <div class="hero-layout">
+          <div class="hero-texto">
+            <p class="eyebrow">Flandes · Tolima</p>
+            <h1>Descanso fresco, piscina en la terraza y el calor justo.</h1>
+            <p>Habitaciones con aire acondicionado, terraza con piscina y bar. A menos de 100 km de Bogotá, entre Flandes y Girardot.</p>
+            <div class="datos">
+              <span class="chip">Piscina en terraza</span>
+              <span class="chip">Aire acondicionado</span>
+              <span class="chip">Desayuno incluido</span>
+            </div>
+          </div>
+          <form class="reserva" id="form-reserva" aria-labelledby="t-reserva" novalidate>
+            <h2 id="t-reserva">Consulta tu estadía</h2>
+            <p class="mini">Te respondemos por WhatsApp con tarifa y disponibilidad.</p>
+            <div class="campos">
+              <div class="campo"><label for="llegada">Llegada</label><input type="date" id="llegada" name="llegada" required></div>
+              <div class="campo"><label for="salida">Salida</label><input type="date" id="salida" name="salida" required></div>
+              <div class="campo">
+                <label for="tipo">Alojamiento</label>
+                <select id="tipo" name="tipo">
+                  <option value="Habitación Doble">Habitación Doble</option>
+                  <option value="Habitación Especial / Pareja">Habitación Especial / Pareja</option>
+                  <option value="Habitación Familiar / Múltiple">Habitación Familiar / Múltiple</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="huespedes">Huéspedes</label>
+                <select id="huespedes" name="huespedes">
+                  <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn--wa" type="submit">Consultar por WhatsApp</button>
+            <p class="aviso" id="error-fechas" role="status"></p>
+            <p class="aviso">Anticipo del 50% para confirmar · Saldo al llegar</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HABITACIONES ============ -->
+    <section class="seccion habitaciones" id="habitaciones">
+      <div class="contenedor">
+        <p class="eyebrow">Habitaciones y espacios</p>
+        <h2 class="titulo-seccion">Cada plan, su espacio</h2>
+        <p class="bajada">Todas las habitaciones incluyen baño privado, desayuno e IVA. Elige clima de ventilador o aire acondicionado según tu preferencia.</p>
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta">
+            <div class="media">
+              <img src="./assets/img/habitacion-doble.jpg" alt="Habitación doble con cama doble, aire acondicionado y baño privado" width="900" height="620" loading="lazy" decoding="async">
+              <span class="etiqueta">Doble</span>
+            </div>
+            <div class="cuerpo">
+              <h3>Habitación Estándar / Doble</h3>
+              <p class="desc">Cama doble, ambiente fresco y sencillo para dos.</p>
+              <ul class="lista"><li>Baño privado</li><li>Ventilador o aire acondicionado</li><li>Desayuno incluido</li></ul>
+              <div class="precio"><span><b>$136.850</b> <small>noche · temp. baja</small></span><a href="#tarifas">Ver tarifas</a></div>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="media">
+              <img src="./assets/img/habitacion-especial.jpg" alt="Habitación especial de pareja con decoración romántica de pétalos y velas" width="900" height="620" loading="lazy" decoding="async">
+              <span class="etiqueta">Pareja</span>
+            </div>
+            <div class="cuerpo">
+              <h3>Habitación Especial / Pareja</h3>
+              <p class="desc">Decoración romántica, velas, pétalos y ambientación cálida.</p>
+              <ul class="lista"><li>Ambientación romántica</li><li>Aire acondicionado</li><li>Baño privado</li></ul>
+              <div class="precio"><span><b>$154.700</b> <small>noche · temp. baja</small></span><a href="#tarifas">Ver tarifas</a></div>
+            </div>
+          </article>
+          <article class="tarjeta">
+            <div class="media">
+              <img src="./assets/img/habitacion-familiar.jpg" alt="Habitación familiar con varias camas para grupos" width="900" height="620" loading="lazy" decoding="async">
+              <span class="etiqueta">Familiar</span>
+            </div>
+            <div class="cuerpo">
+              <h3>Habitación Familiar / Múltiple</h3>
+              <p class="desc">Varias camas, ideal para familias y grupos de amigos.</p>
+              <ul class="lista"><li>Hasta 4 personas</li><li>Aire acondicionado</li><li>Baño privado</li></ul>
+              <div class="precio"><span><b>$255.850</b> <small>noche · temp. baja</small></span><a href="#tarifas">Ver tarifas</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PISCINA Y BAR ============ -->
+    <section class="seccion piscina" id="piscina">
+      <div class="contenedor">
+        <p class="eyebrow">Piscina en terraza y zona bar</p>
+        <h2 class="titulo-seccion">De día, al atardecer y de noche</h2>
+        <p class="bajada">La terraza es el centro del hotel: piscina con vista abierta, coctelería y música. Un plan que empieza con sol y termina con luces bajas.</p>
+        <div class="galeria">
+          <figure>
+            <img src="./assets/img/piscina-dia.jpg" alt="Piscina de la terraza de día, con sombrilla y camastros" width="900" height="1200" loading="lazy" decoding="async">
+            <figcaption>Piscina de día</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/img/piscina-atardecer.jpg" alt="Terraza con piscina al atardecer, cielo rojo y luces encendidas" width="900" height="1200" loading="lazy" decoding="async">
+            <figcaption>Atardecer en la terraza</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/img/bar-noche.jpg" alt="Barra del bar del hotel iluminada de noche con sillas altas" width="900" height="1200" loading="lazy" decoding="async">
+            <figcaption>Bar de noche</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TARIFAS ============ -->
+    <section class="seccion servicios" id="tarifas">
+      <div class="contenedor">
+        <p class="eyebrow">Tarifas</p>
+        <h2 class="titulo-seccion">Precios claros por noche</h2>
+        <p class="bajada">IVA y desayuno incluidos en todas las habitaciones. La tarifa varía según temporada y tipo de climatización.</p>
+        <div class="tabla-envoltura">
+          <table class="tarifas-tabla">
+            <caption class="salto">Tarifas por noche en pesos colombianos</caption>
+            <thead>
+              <tr><th scope="col">Alojamiento</th><th scope="col">Temporada baja</th><th scope="col">Temporada alta</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="rowgroup" colspan="3">Habitaciones con ventilador</th></tr>
+              <tr><th scope="row">Doble · 2 personas</th><td data-label="Baja"><b>$136.850</b></td><td data-label="Alta"><b>$154.700</b></td></tr>
+              <tr><th scope="row">Twin · 3 personas</th><td data-label="Baja"><b>$190.400</b></td><td data-label="Alta"><b>$208.250</b></td></tr>
+              <tr><th scope="row">Triple · 4 personas</th><td data-label="Baja"><b>$238.000</b></td><td data-label="Alta"><b>$255.850</b></td></tr>
+              <tr><th scope="rowgroup" colspan="3">Habitaciones con aire acondicionado</th></tr>
+              <tr><th scope="row">Doble · 2 personas</th><td data-label="Baja"><b>$154.700</b></td><td data-label="Alta"><b>$172.550</b></td></tr>
+              <tr><th scope="row">Twin · 3 personas</th><td data-label="Baja"><b>$208.250</b></td><td data-label="Alta"><b>$226.100</b></td></tr>
+              <tr><th scope="row">Triple · 4 personas</th><td data-label="Baja"><b>$255.850</b></td><td data-label="Alta"><b>$273.700</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notas">
+          <p>Temporada alta: puentes festivos, Semana Santa, semana de receso, diciembre y enero.</p>
+          <p>Precios en pesos colombianos (COP), por noche, con IVA y desayuno incluidos.</p>
+        </div>
+        <h3 class="sub-titulo">Servicios adicionales</h3>
+        <div class="rejilla rejilla--3">
+          <div class="serv"><h3>Pasadía</h3><p>Uso de instalaciones, zona social, piscina y bar. Almuerzo a la carta.</p><span class="val">$75.000</span></div>
+          <div class="serv"><h3>Decoración de cumpleaños</h3><p>En zona social: decoración, torta y botella.</p><span class="val">$70.000</span></div>
+          <div class="serv"><h3>Decoración romántica</h3><p>En la habitación: pétalos, velas, chocolates y botella de vino.</p><span class="val">$85.000</span></div>
+        </div>
+        <div class="pago">
+          <h3>Reserva y medios de pago</h3>
+          <ul><li>Anticipo del 50% para garantizar la reserva.</li><li>El saldo restante se cancela a la llegada.</li></ul>
+          <div class="medios"><span>Bancolombia</span><span>Nequi</span><span>Daviplata</span><span>Tarjetas · PSE</span></div>
+          <!-- TODO: datos de pago y enlace del link de pagos. Nunca claves ni tokens en el HTML. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="seccion ubicacion" id="ubicacion">
+      <div class="contenedor">
+        <p class="eyebrow">Ubicación y contacto</p>
+        <h2 class="titulo-seccion">Flandes, Tolima</h2>
+        <div class="ubic-grid">
+          <div class="dir">
+            <p><strong>Dirección</strong>Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes, Flandes – Tolima.</p>
+            <p><strong>Cómo llegar</strong>Desde Bogotá por la vía principal a Girardot; a menos de 100 km. Ingreso por la vía Espinal – Girardot.</p>
+            <p><strong>WhatsApp</strong><a href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer">310 558 2705</a></p>
+            <p><strong>NIT</strong>901.701.462-6</p>
+            <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          </div>
+          <div class="mapa">
+            <!-- TODO: pegar el embed de Google Maps (Compartir → Insertar mapa) aquí -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.692756882573!2d-74.8156368!3d4.279795799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f29fde509d2b7%3A0x92ab467a812d327f!2sHotel%20Boutique%20Martin's!5e0!3m2!1ses-419!2sco!4v1796826200120!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="sitio-pie">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div>
+          <a class="marca" href="#inicio">
+            <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="168" height="44">
+          </a>
+          <p>Hotel boutique con piscina en terraza en Flandes, Tolima.</p>
+          <p>NIT 901.701.462-6</p>
+          <p>Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes, Flandes – Tolima.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul><li><a href="#habitaciones">Habitaciones</a></li><li><a href="#piscina">Piscina y Bar</a></li><li><a href="#tarifas">Tarifas</a></li><li><a href="#ubicacion">Ubicación</a></li></ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul><li><a href="https://wa.me/573105582705" target="_blank" rel="noopener noreferrer">WhatsApp</a></li><li>310 558 2705</li><li>Flandes, Tolima</li></ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="anio">2026</span> Hotel Boutique Martin's S.A.S. Todos los derechos reservados.</span>
+        <!-- TODO: sustituir por el dominio definitivo de GoDaddy al publicar -->
+        <span>www.martinshotelboutique.com · dominio provisional</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

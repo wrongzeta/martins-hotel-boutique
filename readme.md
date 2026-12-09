@@ -1,0 +1,54 @@
+# Martin's Hotel Boutique — frontend (v1, validación de diseño)
+
+Sitio estático, mobile-first, sin build ni dependencias. Objetivo: validar diseño y publicar vista previa en GitHub Pages antes de conectar reservas y apuntar el dominio.
+
+## Estructura
+
+    index.html
+    README.md
+    assets/css/styles.css
+    assets/js/main.js
+    assets/img/
+
+## Publicar la vista previa
+
+1. Crear repositorio público `martins-hotel-preview`.
+2. Subir `index.html`, `README.md` y la carpeta `assets/`.
+3. Settings -> Pages -> Source: `Deploy from a branch` -> `main` / `/ (root)`.
+4. Abrir la URL `*.github.io` y revisar en móvil real y escritorio.
+
+## Pasar a producción en GoDaddy
+
+- Reemplazar `og:url` y el texto del footer por el dominio definitivo.
+- Añadir `CNAME` solo si el hosting final es GitHub Pages con dominio propio; si migra a hosting GoDaddy, subir los archivos por FTP y activar HTTPS.
+- Completar los `TODO` de mapa, link de pagos y motor de reservas.
+
+## Imágenes
+
+Guarda cada foto en `assets/img/` con estos nombres exactos y medidas recomendadas:
+
+| Archivo | Uso | Medida |
+|---|---|---|
+| hero-terraza.jpg | Fondo del hero | 1600x1200, menos de 350 KB |
+| habitacion-doble.jpg | Tarjeta doble | 900x620 |
+| habitacion-especial.jpg | Tarjeta pareja | 900x620 |
+| habitacion-familiar.jpg | Tarjeta familiar | 900x620 |
+| piscina-dia.jpg | Galería día | 900x1200 |
+| piscina-atardecer.jpg | Galería atardecer | 900x1200 |
+| bar-noche.jpg | Galería bar | 900x1200 |
+| og-portada.jpg | Vista previa al compartir | 1200x630 |
+
+Para el fondo del hero, descomentar la línea `background:url(...)` en la sección Hero del CSS y borrar el degradado.
+
+## Convenciones
+
+- Rutas relativas siempre (`./assets/...`). Nada de rutas absolutas.
+- Externos con `https://`, `target="_blank"` y `rel="noopener noreferrer"`.
+- Sin claves ni tokens en el HTML: solo datos públicos de pago.
+- Imágenes comprimidas, con `width`/`height` y `loading="lazy"` salvo el hero.
+
+## Pendientes antes de publicar
+
+- Confirmar formato de la cuenta de ahorros `659-534425-01`.
+- Unificar el número de WhatsApp de reservas y del pie.
+- Añadir favicon, logo real y política de tratamiento de datos.
