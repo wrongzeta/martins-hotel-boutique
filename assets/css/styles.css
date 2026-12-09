@@ -154,6 +154,21 @@ button{font:inherit}
 .mapa{display:grid;place-items:center;aspect-ratio:4/3;padding:20px;text-align:center;font-size:.8rem;color:#7A6450;border:1px solid var(--linea);border-radius:var(--radio);background:repeating-linear-gradient(45deg,#EDE2D3,#EDE2D3 12px,#E6D8C6 12px,#E6D8C6 24px)}
 .mapa iframe{width:100%;height:100%;border:0;border-radius:var(--radio)}
 
+/* ---------- Ubicación: ventajas y distancias ---------- */
+.ventajas{margin-top:26px}
+.ventaja{background:var(--arena);border:1px solid var(--linea);border-radius:var(--radio);padding:20px 18px;box-shadow:var(--sombra);transition:transform .2s ease}
+.ventaja:hover{transform:translateY(-3px)}
+.ventaja svg{width:30px;height:30px;color:var(--terracota);margin-bottom:10px}
+.ventaja h3{font-size:1.05rem;margin-bottom:6px}
+.ventaja p{font-size:.9rem;color:var(--tinta-2)}
+.distancias{margin-top:30px;border:1px solid var(--linea);border-radius:var(--radio);background:var(--blanco);padding:22px 20px;box-shadow:var(--sombra)}
+.distancias h3{font-size:1.1rem;margin-bottom:4px}
+.distancias .mini{font-size:.8rem;color:#7A6450;margin-bottom:14px}
+.distancias ul{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.distancias li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:.94rem;border-bottom:1px dashed var(--linea);padding-bottom:10px}
+.distancias li:last-child{border-bottom:0;padding-bottom:0}
+.distancias .tiempo{color:var(--terracota);font-weight:700;white-space:nowrap}
+
 .sitio-pie{background:var(--tinta);color:#C9B9AC;padding:48px 0 26px;font-size:.88rem}
 .sitio-pie .marca{color:#fff;margin-bottom:14px}
 .sitio-pie .marca small{color:var(--oro)}
@@ -196,6 +211,7 @@ button{font:inherit}
   .reserva{margin-top:0}
   .rejilla--3{grid-template-columns:repeat(3,1fr)}
   .servicios .rejilla{grid-template-columns:repeat(3,1fr)}
+  .ventajas{grid-template-columns:repeat(4,1fr)}
 }
 
 @media (prefers-reduced-motion:reduce){

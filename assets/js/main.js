@@ -98,7 +98,7 @@
   }
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure');
+  const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias');
   if (!reduce && 'IntersectionObserver' in window && objetivos.length) {
     objetivos.forEach((el) => el.classList.add('revelar'));
     const obs = new IntersectionObserver((entradas) => {
