@@ -49,6 +49,12 @@ Para el fondo del hero, descomentar la línea `background:url(...)` en la secci�
 
 ## Pendientes antes de publicar
 
-- Confirmar formato de la cuenta de ahorros `659-534425-01`.
-- Unificar el número de WhatsApp de reservas y del pie.
-- Añadir favicon, logo real y política de tratamiento de datos.
+- [ ] Dominio definitivo: `canonical`, `og:url`, `og:image`, JSON-LD, y quitar "dominio provisional" del footer
+- [ ] Fotos adicionales de la galería (zona social, baños, fachada, bar de día)
+- [ ] Servicios reales del hotel (wifi, parqueadero, recepción, TV, nevera)
+- [ ] Preguntas frecuentes y políticas oficiales (horarios, cancelación, niños, mascotas)
+- [ ] Datos o link de pagos (nunca claves ni tokens en el HTML)
+- [ ] Validar Lobby: tarifas, anticipo del 50% y medios de pago
+- [ ] Tiempos a Piscilago, Lagosol y Playa Hawai (hoy sin minutos)
+- [ ] Revisión legal de la política de datos
+- [ ] Confirmar el RNT 83846 en la consulta pública

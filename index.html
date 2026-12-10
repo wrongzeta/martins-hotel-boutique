@@ -6,7 +6,6 @@
   <title>Martin's Hotel Boutique | Flandes, Tolima — Piscina en terraza</title>
   <meta name="description" content="Hotel boutique en Flandes, Tolima: habitaciones con aire acondicionado, piscina en terraza y bar. Ubicación tranquila, cerca de los parques principales y con buena conexión a los planes recreativos de la región. A menos de 100 km de Bogotá. Tarifas con IVA y desayuno incluidos.">
   <meta name="theme-color" content="#241C18">
-  <!-- TODO: confirmar el dominio definitivo antes de publicar -->
   <link rel="canonical" href="https://www.martinshotelboutique.com/">
   <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -14,7 +13,6 @@
   <meta property="og:site_name" content="Martin's Hotel Boutique">
   <meta property="og:title" content="Martin's Hotel Boutique — Flandes, Tolima">
   <meta property="og:description" content="Descanso fresco, piscina en terraza y bar. Tarifas claras con desayuno incluido.">
-  <!-- TODO: crear og-portada.jpg (1200x630). Las redes exigen URL absoluta. -->
   <meta property="og:image" content="https://www.martinshotelboutique.com/assets/img/og-portada.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -106,7 +104,6 @@
   <main id="contenido">
 
     <!-- ============ HERO ============ -->
-    <!-- TODO: imagen de fondo real en CSS (.hero) → ./assets/img/hero-terraza.jpg (1600x1200, <350 KB) -->
     <section class="hero" id="inicio">
       <div class="contenedor hero-in">
         <div class="hero-layout">
@@ -143,7 +140,7 @@
               </div>
             </div>
             <button class="btn btn--wa" type="submit">Consultar por WhatsApp</button>
-            <p class="aviso" id="error-fechas" role="status"></p>
+            <output class="aviso" id="error-fechas" for="llegada salida"></output>
             <p class="separador"><span>o reserva directo</span></p>
             <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="hero">Reservar en línea</a>
             <p class="aviso">Anticipo del 50% para confirmar · Saldo al llegar</p>
@@ -218,18 +215,11 @@
             <img src="./assets/img/bar-noche.jpg" alt="Barra del bar del hotel iluminada de noche con sillas altas" width="900" height="1200" loading="lazy" decoding="async">
             <figcaption>Bar de noche</figcaption>
           </figure>
-          <!-- TODO (pendiente): más fotos reales (zona social, baños, fachada, bar de día).
-          <figure>
-            <img src="./assets/img/zona-social.jpg" alt="Descripción real de la foto" width="900" height="1200" loading="lazy" decoding="async">
-            <figcaption>Zona social</figcaption>
-          </figure>
-          -->
         </div>
       </div>
     </section>
 
     <!-- ============ SERVICIOS Y COMODIDADES ============ -->
-    <!-- TODO: agregar solo lo que existe de verdad (wifi, parqueadero, recepción, TV, nevera...). -->
     <section class="seccion comodidades" id="comodidades">
       <div class="contenedor">
         <p class="eyebrow">Servicios y comodidades</p>
@@ -319,13 +309,11 @@
           <ul><li>Anticipo del 50% para garantizar la reserva.</li><li>El saldo restante se cancela a la llegada.</li></ul>
           <div class="medios"><span>Bancolombia</span><span>Nequi</span><span>Daviplata</span><span>Tarjetas · PSE</span></div>
           <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="tarifas">Reservar en línea</a>
-          <!-- TODO: datos de pago y enlace del link de pagos. Nunca claves ni tokens en el HTML. -->
         </div>
       </div>
     </section>
 
     <!-- ============ PREGUNTAS FRECUENTES Y POLÍTICAS ============ -->
-    <!-- TODO: reemplazar por las preguntas reales que más llegan por WhatsApp y por las políticas oficiales del hotel. -->
     <section class="seccion preguntas" id="preguntas">
       <div class="contenedor">
         <p class="eyebrow">Preguntas frecuentes</p>
@@ -493,10 +481,9 @@
           </ul>
         </div>
       </div>
-       <div class="legal">
+      <div class="legal">
         <span>© <span id="anio">2026</span> Hotel Boutique Martin's S.A.S. Todos los derechos reservados.</span>
         <span><a href="./politica-datos.html">Política de tratamiento de datos personales</a></span>
-        <!-- TODO: sustituir por el dominio definitivo de GoDaddy al publicar -->
         <span>www.martinshotelboutique.com · dominio provisional</span>
       </div>
     </div>

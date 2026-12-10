@@ -30,7 +30,7 @@ button{font:inherit}
 .salto{position:absolute;left:-9999px;top:0;background:var(--blanco);color:var(--tinta);padding:10px 16px;z-index:99}
 .salto:focus{left:8px;top:8px}
 
-.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terracota)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terracota-osc)}
 .eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
 .titulo-seccion{font-size:clamp(1.9rem,5.2vw,2.9rem);margin-bottom:14px}
 .sub-titulo{font-size:1.35rem;margin:40px 0 16px}
@@ -72,8 +72,7 @@ button{font:inherit}
 .panel ul{list-style:none;margin:0;padding:8px 20px 18px}
 .panel a{display:block;padding:13px 0;text-decoration:none;font-weight:500;border-bottom:1px solid var(--linea)}
 
-.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
-/* TODO: reemplazar el degradado por: background:url("../img/hero-terraza.jpg") center/cover no-repeat; */
+.hero{position:relative;overflow:hidden;color:#fff;background:url("../img/hero-terraza.jpg") center/cover no-repeat,linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,13,.58),rgba(24,17,13,.32) 45%,rgba(24,17,13,.82))}
 .hero-in{position:relative;z-index:2;padding:56px 0 40px}
 .hero .eyebrow{color:#F2D3BE}
@@ -90,7 +89,7 @@ button{font:inherit}
 .campo input,.campo select{width:100%;padding:12px;border:1px solid var(--linea);border-radius:12px;background:#fff;font:inherit;font-size:.92rem;color:var(--tinta)}
 .campo input:focus,.campo select:focus{outline:2px solid var(--oro);outline-offset:1px;border-color:var(--oro)}
 .reserva .btn{width:100%;margin-top:14px}
-.aviso{font-size:.72rem;color:var(--tinta-2);margin-top:10px;text-align:center}
+.aviso{display:block;font-size:.72rem;color:var(--tinta-2);margin-top:10px;text-align:center}
 .aviso.error{color:#A33B22;font-weight:600}
 .aviso:empty{margin:0}
 .separador{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.72rem;color:var(--tinta-2);text-transform:uppercase;letter-spacing:.1em}
@@ -167,6 +166,7 @@ button{font:inherit}
 .politicas strong{color:var(--tinta)}
 .politicas .btn{justify-self:start}
 
+/* ---------- Ubicación ---------- */
 .ubicacion{background:var(--blanco)}
 .ubic-grid{display:grid;gap:26px;margin-top:30px}
 .dir{display:grid;gap:14px;font-size:.94rem;color:var(--tinta-2)}
@@ -175,7 +175,7 @@ button{font:inherit}
 .dir .btn{margin-top:6px;justify-self:start;color:#fff}
 .dir .btn--fantasma{color:var(--tinta);margin-top:0}
 .acciones-mapa{display:flex;flex-wrap:wrap;gap:10px}
-.mapa{display:grid;place-items:center;aspect-ratio:4/3;padding:20px;text-align:center;font-size:.8rem;color:#7A6450;border:1px solid var(--linea);border-radius:var(--radio);background:repeating-linear-gradient(45deg,#EDE2D3,#EDE2D3 12px,#E6D8C6 12px,#E6D8C6 24px)}
+.mapa{display:grid;place-items:center;aspect-ratio:4/3;padding:20px;text-align:center;font-size:.8rem;color:var(--tinta-2);border:1px solid var(--linea);border-radius:var(--radio);background:repeating-linear-gradient(45deg,#EDE2D3,#EDE2D3 12px,#E6D8C6 12px,#E6D8C6 24px)}
 .mapa iframe{width:100%;height:100%;border:0;border-radius:var(--radio)}
 
 /* ---------- Ubicación: ventajas y distancias ---------- */
@@ -192,6 +192,7 @@ button{font:inherit}
 .distancias li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:.94rem;border-bottom:1px dashed var(--linea);padding-bottom:10px}
 .distancias li:last-child{border-bottom:0;padding-bottom:0}
 .distancias .tiempo{color:var(--terracota);font-weight:700;white-space:nowrap}
+.opiniones{margin-top:26px}
 .opiniones .btn{justify-self:start}
 
 /* ---------- Footer ---------- */
