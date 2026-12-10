@@ -72,8 +72,10 @@ button{font:inherit}
 .panel ul{list-style:none;margin:0;padding:8px 20px 18px}
 .panel a{display:block;padding:13px 0;text-decoration:none;font-weight:500;border-bottom:1px solid var(--linea)}
 
-.hero{position:relative;overflow:hidden;color:#fff;background:url("../img/hero-terraza.jpg") center/cover no-repeat,linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,13,.58),rgba(24,17,13,.32) 45%,rgba(24,17,13,.82))}
+/* ---------- Hero: foto suavizada (oculta el pixelado) ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
+.hero::before{content:"";position:absolute;inset:-24px;z-index:0;background:url("../img/hero-terraza.jpg") center/cover no-repeat;filter:blur(7px);transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(24,17,13,.66),rgba(24,17,13,.5) 45%,rgba(24,17,13,.88))}
 .hero-in{position:relative;z-index:2;padding:56px 0 40px}
 .hero .eyebrow{color:#F2D3BE}
 .hero h1{font-size:clamp(2.3rem,8.5vw,4.2rem);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.28)}
