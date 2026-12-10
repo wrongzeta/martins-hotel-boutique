@@ -72,8 +72,10 @@ button{font:inherit}
 .panel ul{list-style:none;margin:0;padding:8px 20px 18px}
 .panel a{display:block;padding:13px 0;text-decoration:none;font-weight:500;border-bottom:1px solid var(--linea)}
 
-.hero{position:relative;overflow:hidden;color:#fff;background:url("../img/hero-terraza.jpg") center/cover no-repeat,linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,13,.58),rgba(24,17,13,.32) 45%,rgba(24,17,13,.82))}
+/* ---------- Hero: foto suavizada (oculta el pixelado) ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
+.hero::before{content:"";position:absolute;inset:-24px;z-index:0;background:url("../img/hero-terraza.jpg") center/cover no-repeat;filter:blur(7px);transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(24,17,13,.66),rgba(24,17,13,.5) 45%,rgba(24,17,13,.88))}
 .hero-in{position:relative;z-index:2;padding:56px 0 40px}
 .hero .eyebrow{color:#F2D3BE}
 .hero h1{font-size:clamp(2.3rem,8.5vw,4.2rem);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.28)}
@@ -117,13 +119,20 @@ button{font:inherit}
 .piscina{background:var(--tinta);color:#fff}
 .piscina .bajada{color:#D9C9BB}
 .piscina .eyebrow{color:var(--oro)}
-.galeria{display:grid;gap:12px;margin-top:30px}
-.galeria + .galeria{margin-top:12px}
-.galeria figure{position:relative;margin:0;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#2A211C}
-.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.galeria--ancha figure:nth-child(2) img{object-position:left center}
-.galeria figure:hover img{transform:scale(1.04)}
-.galeria figcaption{position:absolute;inset:auto 0 0 0;padding:14px;font-size:.82rem;font-weight:600;background:linear-gradient(transparent,rgba(15,10,8,.85))}
+
+/* ---------- Carrusel de fotos ---------- */
+.carrusel{margin-top:30px}
+.carrusel-pista{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.carrusel-pista::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 80%;margin:0;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#2A211C;scroll-snap-align:start}
+.slide img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.slide:hover img{transform:scale(1.04)}
+.slide figcaption{position:absolute;inset:auto 0 0 0;padding:14px;font-size:.82rem;font-weight:600;background:linear-gradient(transparent,rgba(15,10,8,.85))}
+.carrusel-ctrl{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.carrusel-btn{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;transition:background .2s ease,opacity .2s ease}
+.carrusel-btn:hover:not(:disabled){background:rgba(255,255,255,.14)}
+.carrusel-btn:disabled{opacity:.35;cursor:default}
+.carrusel-btn svg{width:20px;height:20px}
 
 .comodidades{background:var(--arena)}
 .comodidades .ventaja{background:var(--blanco)}
@@ -232,10 +241,7 @@ button{font:inherit}
   .seccion{padding:88px 0}
   .rejilla{grid-template-columns:repeat(2,1fr)}
   .campos{grid-template-columns:1fr 1fr}
-  .galeria{grid-template-columns:repeat(3,1fr)}
-  .galeria figure{aspect-ratio:3/4}
-  .galeria--ancha{grid-template-columns:repeat(3,1fr)}
-  .galeria--ancha figure{aspect-ratio:4/3}
+  .slide{flex-basis:calc((100% - 12px) / 2)}
   .ubic-grid{grid-template-columns:1fr 1fr;align-items:start}
   .mapa{aspect-ratio:1/1}
   .pie-grid{grid-template-columns:1.4fr 1fr 1fr}
@@ -259,6 +265,7 @@ button{font:inherit}
   .hero-in{padding:86px 0 64px}
   .hero-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
   .reserva{margin-top:0}
+  .slide{flex-basis:calc((100% - 24px) / 3)}
   .rejilla--3{grid-template-columns:repeat(3,1fr)}
   .rejilla--4{grid-template-columns:repeat(4,1fr)}
   .servicios .rejilla{grid-template-columns:repeat(3,1fr)}
