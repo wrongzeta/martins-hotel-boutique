@@ -9,7 +9,6 @@
   };
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Medición (solo si hay gaId) ---------- */
   const iniciarMedicion = () => {
@@ -72,57 +71,6 @@
   /* ---------- Año del pie ---------- */
   const anio = $('#anio');
   if (anio) anio.textContent = String(new Date().getFullYear());
-
-  /* ---------- Carrusel de fotos ---------- */
-  const carrusel = $('.carrusel');
-  if (carrusel) {
-    const pista = $('.carrusel-pista', carrusel);
-    const anterior = $('[data-dir="-1"]', carrusel);
-    const siguiente = $('[data-dir="1"]', carrusel);
-    const slides = pista ? Array.from(pista.children) : [];
-
-    if (pista && anterior && siguiente && slides.length > 1) {
-      const comportamiento = reduce ? 'auto' : 'smooth';
-      const limite = () => pista.scrollWidth - pista.clientWidth - 2;
-      const paso = () => slides[1].offsetLeft - slides[0].offsetLeft;
-
-      const actualizar = () => {
-        anterior.disabled = pista.scrollLeft <= 2;
-        siguiente.disabled = pista.scrollLeft >= limite();
-      };
-
-      const mover = (dir) => pista.scrollBy({ left: dir * paso(), behavior: comportamiento });
-
-      const avanzar = () => {
-        if (pista.scrollLeft >= limite()) pista.scrollTo({ left: 0, behavior: comportamiento });
-        else mover(1);
-      };
-
-      let timer = null;
-      let detenido = reduce;
-      const parar = () => { clearInterval(timer); timer = null; };
-      const iniciar = () => { if (!detenido && !timer) timer = setInterval(avanzar, 4500); };
-      const detenerParaSiempre = () => { detenido = true; parar(); };
-
-      anterior.addEventListener('click', () => { detenerParaSiempre(); mover(-1); });
-      siguiente.addEventListener('click', () => { detenerParaSiempre(); mover(1); });
-      pista.addEventListener('pointerdown', detenerParaSiempre);
-      pista.addEventListener('wheel', detenerParaSiempre, { passive: true });
-      carrusel.addEventListener('keydown', detenerParaSiempre);
-      carrusel.addEventListener('pointerenter', parar);
-      carrusel.addEventListener('pointerleave', iniciar);
-      carrusel.addEventListener('focusin', parar);
-      pista.addEventListener('scroll', actualizar, { passive: true });
-      window.addEventListener('resize', actualizar);
-      actualizar();
-
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver((entradas) => {
-          entradas.forEach((entrada) => (entrada.isIntersecting ? iniciar() : parar()));
-        }, { threshold: 0.4 }).observe(carrusel);
-      }
-    }
-  }
 
   /* ---------- Fechas (en hora local, no UTC) ---------- */
   const form = $('#form-reserva');
@@ -195,7 +143,8 @@
   }
 
   /* ---------- Animación de entrada ---------- */
-  const objetivos = document.querySelectorAll('.tarjeta, .serv, .ventaja, .distancias, .faq details, .politicas, .carrusel');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias, .faq details, .politicas');
   if (!reduce && 'IntersectionObserver' in window && objetivos.length) {
     objetivos.forEach((el) => el.classList.add('revelar'));
     const obs = new IntersectionObserver((entradas) => {
