@@ -6,13 +6,20 @@
   <title>Martin's Hotel Boutique | Flandes, Tolima — Piscina en terraza</title>
   <meta name="description" content="Hotel boutique en Flandes, Tolima: habitaciones con aire acondicionado, piscina en terraza y bar. Ubicación tranquila, cerca de los parques principales y con buena conexión a los planes recreativos de la región. A menos de 100 km de Bogotá. Tarifas con IVA y desayuno incluidos.">
   <meta name="theme-color" content="#241C18">
+  <!-- TODO: confirmar el dominio definitivo antes de publicar -->
+  <link rel="canonical" href="https://www.martinshotelboutique.com/">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Martin's Hotel Boutique">
   <meta property="og:title" content="Martin's Hotel Boutique — Flandes, Tolima">
   <meta property="og:description" content="Descanso fresco, piscina en terraza y bar. Tarifas claras con desayuno incluido.">
-  <meta property="og:image" content="./assets/img/og-portada.jpg"><!-- TODO: 1200x630 -->
-  <meta property="og:url" content="https://www.martinshotelboutique.com/"><!-- TODO: dominio GoDaddy -->
+  <!-- TODO: crear og-portada.jpg (1200x630). Las redes exigen URL absoluta. -->
+  <meta property="og:image" content="https://www.martinshotelboutique.com/assets/img/og-portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.martinshotelboutique.com/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'self' https://wa.me;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +27,41 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/styles.css">
-  <!-- TODO: favicon en ./assets/img/favicon.svg -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Martin's Hotel Boutique",
+    "legalName": "Hotel Boutique Martin's S.A.S.",
+    "url": "https://www.martinshotelboutique.com/",
+    "telephone": "+573105582705",
+    "image": "https://www.martinshotelboutique.com/assets/img/og-portada.jpg",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "Registro Nacional de Turismo",
+      "value": "83846"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes",
+      "addressLocality": "Flandes",
+      "addressRegion": "Tolima",
+      "addressCountry": "CO"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 4.2797958, "longitude": -74.8156368 },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=4.2797958,-74.8156368",
+    "sameAs": [
+      "https://www.instagram.com/hotelboutiquemartins/",
+      "https://www.facebook.com/hotelboutiquemartins/"
+    ],
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Piscina", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Desayuno incluido", "value": true }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="salto" href="#contenido">Ir al contenido</a>
@@ -29,19 +70,21 @@
   <header class="sitio-header">
     <div class="contenedor barra">
       <a class="marca" href="#inicio">
-        <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="168" height="44">
+        <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="126" height="72">
       </a>
       <nav class="nav" aria-label="Navegación principal">
         <ul>
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#habitaciones">Habitaciones</a></li>
           <li><a href="#piscina">Piscina y Bar</a></li>
+          <li><a href="#comodidades">Servicios</a></li>
           <li><a href="#tarifas">Tarifas</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
           <li><a href="#ubicacion">Ubicación</a></li>
         </ul>
       </nav>
       <div class="acciones">
-        <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer">Reservar</a>
+        <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="header">Reservar</a>
         <button class="hamburguesa" type="button" aria-expanded="false" aria-controls="panel-movil" aria-label="Abrir menú">
           <i></i><i></i><i></i>
         </button>
@@ -52,7 +95,9 @@
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#habitaciones">Habitaciones</a></li>
         <li><a href="#piscina">Piscina y Bar</a></li>
+        <li><a href="#comodidades">Servicios</a></li>
         <li><a href="#tarifas">Tarifas</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
         <li><a href="#ubicacion">Ubicación</a></li>
       </ul>
     </div>
@@ -100,7 +145,7 @@
             <button class="btn btn--wa" type="submit">Consultar por WhatsApp</button>
             <p class="aviso" id="error-fechas" role="status"></p>
             <p class="separador"><span>o reserva directo</span></p>
-            <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer">Reservar en línea</a>
+            <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="hero">Reservar en línea</a>
             <p class="aviso">Anticipo del 50% para confirmar · Saldo al llegar</p>
           </form>
         </div>
@@ -173,6 +218,64 @@
             <img src="./assets/img/bar-noche.jpg" alt="Barra del bar del hotel iluminada de noche con sillas altas" width="900" height="1200" loading="lazy" decoding="async">
             <figcaption>Bar de noche</figcaption>
           </figure>
+          <!-- TODO (pendiente): más fotos reales (zona social, baños, fachada, bar de día).
+          <figure>
+            <img src="./assets/img/zona-social.jpg" alt="Descripción real de la foto" width="900" height="1200" loading="lazy" decoding="async">
+            <figcaption>Zona social</figcaption>
+          </figure>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS Y COMODIDADES ============ -->
+    <!-- TODO: agregar solo lo que existe de verdad (wifi, parqueadero, recepción, TV, nevera...). -->
+    <section class="seccion comodidades" id="comodidades">
+      <div class="contenedor">
+        <p class="eyebrow">Servicios y comodidades</p>
+        <h2 class="titulo-seccion">Lo que encuentras en el hotel</h2>
+        <p class="bajada">Un espacio pensado para descansar, con los servicios esenciales incluidos en tu tarifa.</p>
+        <div class="rejilla rejilla--4">
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5a2 2 0 0 1 4 0M14 13V5a2 2 0 0 1 4 0"/><path d="M3 16c2 0 2-1.5 4.5-1.5S10 16 12 16s2-1.5 4.5-1.5S19 16 21 16"/><path d="M3 20c2 0 2-1.5 4.5-1.5S10 20 12 20s2-1.5 4.5-1.5S19 20 21 20"/></svg>
+            <h3>Piscina en terraza</h3>
+            <p>Piscina con vista abierta para disfrutar de día y al atardecer.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14l-7 8z"/><path d="M12 12v8M8 20h8"/></svg>
+            <h3>Bar y coctelería</h3>
+            <p>Zona bar con coctelería y música en la terraza.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg>
+            <h3>Aire o ventilador</h3>
+            <p>Elige habitación con aire acondicionado o con ventilador.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg>
+            <h3>Baño privado</h3>
+            <p>Todas las habitaciones cuentan con baño privado.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/></svg>
+            <h3>Desayuno incluido</h3>
+            <p>El desayuno y el IVA están incluidos en todas las tarifas.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.6 0 4.5 2 4.5 4.5"/></svg>
+            <h3>Zona social</h3>
+            <p>Espacio común para compartir con tu familia o tu grupo.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+            <h3>Pasadía</h3>
+            <p>Disfruta las instalaciones, la piscina y el bar sin hospedarte.</p>
+          </div>
+          <div class="ventaja">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+            <h3>Decoraciones</h3>
+            <p>Decoración romántica y de cumpleaños para tus fechas especiales.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -215,8 +318,61 @@
           <h3>Reserva y medios de pago</h3>
           <ul><li>Anticipo del 50% para garantizar la reserva.</li><li>El saldo restante se cancela a la llegada.</li></ul>
           <div class="medios"><span>Bancolombia</span><span>Nequi</span><span>Daviplata</span><span>Tarjetas · PSE</span></div>
-          <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer">Reservar en línea</a>
+          <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="tarifas">Reservar en línea</a>
           <!-- TODO: datos de pago y enlace del link de pagos. Nunca claves ni tokens en el HTML. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS FRECUENTES Y POLÍTICAS ============ -->
+    <!-- TODO: reemplazar por las preguntas reales que más llegan por WhatsApp y por las políticas oficiales del hotel. -->
+    <section class="seccion preguntas" id="preguntas">
+      <div class="contenedor">
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2 class="titulo-seccion">Antes de reservar</h2>
+        <p class="bajada">Respuestas rápidas a lo que más nos consultan. Si tienes otra duda, escríbenos por WhatsApp.</p>
+        <div class="preguntas-grid">
+          <div class="faq">
+            <details>
+              <summary>¿El desayuno está incluido?</summary>
+              <p>Sí. Todas las tarifas de habitación incluyen desayuno e IVA.</p>
+            </details>
+            <details>
+              <summary>¿Cómo hago mi reserva?</summary>
+              <p>Puedes reservar en línea desde nuestro motor de reservas o consultar disponibilidad por WhatsApp. Para garantizar la reserva se requiere un anticipo del 50%; el saldo se cancela a la llegada.</p>
+            </details>
+            <details>
+              <summary>¿Cuándo aplica la temporada alta?</summary>
+              <p>En puentes festivos, Semana Santa, semana de receso, diciembre y enero.</p>
+            </details>
+            <details>
+              <summary>¿Tienen habitaciones con aire acondicionado?</summary>
+              <p>Sí. Hay habitaciones con ventilador y habitaciones con aire acondicionado, con tarifas diferentes. Puedes verlas en la tabla de tarifas.</p>
+            </details>
+            <details>
+              <summary>¿Qué incluye el pasadía?</summary>
+              <p>Uso de las instalaciones, zona social, piscina y bar, con almuerzo a la carta. Su valor es de $75.000.</p>
+            </details>
+            <details>
+              <summary>¿Pueden decorar la habitación para una fecha especial?</summary>
+              <p>Sí. La decoración romántica en la habitación (pétalos, velas, chocolates y botella de vino) cuesta $85.000. La decoración de cumpleaños en zona social (decoración, torta y botella) cuesta $70.000.</p>
+            </details>
+            <details>
+              <summary>¿Dónde queda el hotel y cómo llego?</summary>
+              <p>Estamos en el Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes, Flandes – Tolima, a menos de 100 km de Bogotá. Desde Bogotá, toma la vía principal hacia Girardot.</p>
+            </details>
+          </div>
+
+          <aside class="politicas">
+            <h3>Políticas del hotel</h3>
+            <ul>
+              <li><strong>Reserva:</strong> anticipo del 50% para garantizar; saldo a la llegada.</li>
+              <li><strong>Horarios:</strong> te confirmamos la hora de ingreso y de salida al reservar.</li>
+              <li><strong>Cancelaciones:</strong> consulta las condiciones de cancelación y reprogramación por WhatsApp antes de pagar el anticipo.</li>
+              <li><strong>Niños, mascotas y visitantes:</strong> si viajas con niños o mascotas, o quieres recibir visitantes, consúltanos antes de reservar.</li>
+            </ul>
+            <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20mi%20reserva" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="preguntas">Preguntar por WhatsApp</a>
+          </aside>
         </div>
       </div>
     </section>
@@ -253,7 +409,7 @@
 
         <div class="distancias">
           <h3>A pocos minutos de todo</h3>
-          <p class="mini">Tiempos aproximados en carro</p>
+          <p class="mini">Tiempos estimados en carro; pueden variar según el tráfico y la temporada.</p>
           <ul>
             <li>Parque Principal de Girardot <span class="tiempo">8 min</span></li>
             <li>Malecón del Río Magdalena <span class="tiempo">10 min</span></li>
@@ -276,15 +432,25 @@
           <div class="dir">
             <p><strong>Dirección</strong>Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes, Flandes – Tolima.</p>
             <p><strong>Cómo llegar</strong>Desde Bogotá por la vía principal a Girardot; a menos de 100 km. Ingreso por la vía Espinal – Girardot.</p>
-            <p><strong>WhatsApp</strong><a href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer">310 558 2705</a></p>
+            <p><strong>WhatsApp</strong><a href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="ubicacion">310 558 2705</a></p>
             <p><strong>Redes</strong><a href="https://www.instagram.com/hotelboutiquemartins/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.facebook.com/hotelboutiquemartins/" target="_blank" rel="noopener noreferrer">Facebook</a></p>
             <p><strong>NIT</strong>901.701.462-6</p>
-            <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+            <p><strong>RNT</strong>83846</p>
+            <div class="acciones-mapa">
+              <a class="btn btn--fantasma" href="https://www.google.com/maps/search/?api=1&amp;query=4.2797958,-74.8156368" target="_blank" rel="noopener noreferrer" data-evento="abrir_mapa" data-destino="google_maps">Abrir en Google Maps</a>
+              <a class="btn btn--fantasma" href="https://waze.com/ul?ll=4.2797958,-74.8156368&amp;navigate=yes" target="_blank" rel="noopener noreferrer" data-evento="abrir_mapa" data-destino="waze">Abrir en Waze</a>
+            </div>
+            <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="ubicacion_boton">Escribir por WhatsApp</a>
           </div>
           <div class="mapa">
-            <!-- TODO: pegar el embed de Google Maps (Compartir → Insertar mapa) aquí -->
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.692756882573!2d-74.8156368!3d4.279795799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f29fde509d2b7%3A0x92ab467a812d327f!2sHotel%20Boutique%20Martin's!5e0!3m2!1ses-419!2sco!4v1796826200120!5m2!1ses-419!2sco" width="600" height="450" title="Mapa de ubicación de Martin's Hotel Boutique" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
+        </div>
+
+        <div class="distancias opiniones">
+          <h3>Opiniones de huéspedes</h3>
+          <p class="mini">Lee lo que dicen quienes ya nos visitaron.</p>
+          <a class="btn btn--fantasma" href="https://www.google.com/travel/search?q=hotel%20martin%27s%20flandes%20rnt&amp;g2lbs=ALtlIY05zJVpy-pzi0DhCkwOLXqXsJz_C9tWOF8mO8JOtuJpJukRBGLe_yAvKTbc2yxddNYf8m-XHODr1Il8Ts2XcjbJurE1WVdlWdxaETlGYaCpDlBx9OHZeY9WwniNvEm6Ohh160Yx_KjBgmLXxu2ArBKLV9E1u0JtkEgNo25baNsSwe5SHoyz85XpFhxXQp_psjSd8wFLDmE-T0G3VZQK74evgS-5S6gcQeCkPHHSL1KkhWNBL1dX9HRsmTTQbxJN4Uhx2tMO&amp;hl=es-419&amp;gl=co&amp;cs=1&amp;ssta=1&amp;ts=CAEaRwopEicyJTB4OGUzZjI5ZmRlNTA5ZDJiNzoweDkyYWI0NjdhODEyZDMyN2YSGhIUCgcI6g8QDBgLEgcI6g8QDBgMGAEyAhAA&amp;qs=CAEyFENnc0lfLVMwaWFqUDBkV1NBUkFCOAJCCQl_Mi2Bekarkg&amp;ap=ugEHcmV2aWV3cw&amp;ictx=111&amp;ved=0CAAQ5JsGahcKEwiQ8dycwcmYAxUAAAAAHQAAAAAQBg" target="_blank" rel="noopener noreferrer" data-evento="ver_opiniones" data-destino="google_travel">Ver opiniones en Google</a>
         </div>
       </div>
     </section>
@@ -297,10 +463,11 @@
       <div class="pie-grid">
         <div>
           <a class="marca" href="#inicio">
-            <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="168" height="44">
+            <img class="logo" src="./assets/img/logo.svg" alt="Martin's Hotel Boutique" width="112" height="64">
           </a>
           <p>Hotel boutique con piscina en terraza en Flandes, Tolima.</p>
           <p>NIT 901.701.462-6</p>
+          <p>RNT 83846</p>
           <p>Km 3 vía Espinal – Girardot, Barrio Quintas de Flandes, Flandes – Tolima.</p>
         </div>
         <div>
@@ -308,15 +475,17 @@
           <ul>
             <li><a href="#habitaciones">Habitaciones</a></li>
             <li><a href="#piscina">Piscina y Bar</a></li>
+            <li><a href="#comodidades">Servicios</a></li>
             <li><a href="#tarifas">Tarifas</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
             <li><a href="#ubicacion">Ubicación</a></li>
-            <li><a href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer">Reservar en línea</a></li>
+            <li><a href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="footer">Reservar en línea</a></li>
           </ul>
         </div>
         <div>
           <h4>Contacto</h4>
           <ul>
-            <li><a href="https://wa.me/573105582705" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href="https://wa.me/573105582705" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="footer">WhatsApp</a></li>
             <li>310 558 2705</li>
             <li><a href="https://www.instagram.com/hotelboutiquemartins/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li><a href="https://www.facebook.com/hotelboutiquemartins/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
@@ -324,13 +493,19 @@
           </ul>
         </div>
       </div>
-      <div class="legal">
+       <div class="legal">
         <span>© <span id="anio">2026</span> Hotel Boutique Martin's S.A.S. Todos los derechos reservados.</span>
+        <span><a href="./politica-datos.html">Política de tratamiento de datos personales</a></span>
         <!-- TODO: sustituir por el dominio definitivo de GoDaddy al publicar -->
         <span>www.martinshotelboutique.com · dominio provisional</span>
       </div>
     </div>
   </footer>
+
+  <a class="wa-flotante" href="https://wa.me/573105582705?text=Hola%2C%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" data-evento="contacto_whatsapp" data-destino="flotante">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.1-4.9A8 8 0 1 1 21 12z"/></svg>
+    <span>Escríbenos</span>
+  </a>
 
   <script src="./assets/js/main.js" defer></script>
 </body>

@@ -3,10 +3,36 @@
 
   const CONFIG = {
     whatsapp: '573105582705',
-    mensajeBase: "Hola Martin's Hotel Boutique, quiero consultar disponibilidad:"
+    mensajeBase: "Hola Martin's Hotel Boutique, quiero consultar disponibilidad:",
+    // ID de Google Analytics 4 (formato G-XXXXXXXXXX). Vacío = no se carga ninguna medición.
+    gaId: ''
   };
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
+
+  /* ---------- Medición (solo si hay gaId) ---------- */
+  const iniciarMedicion = () => {
+    if (!CONFIG.gaId) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', CONFIG.gaId);
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(CONFIG.gaId)}`;
+    document.head.appendChild(s);
+  };
+
+  const evento = (nombre, params) => {
+    if (typeof window.gtag === 'function') window.gtag('event', nombre, params || {});
+  };
+
+  iniciarMedicion();
+
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest('[data-evento]');
+    if (el) evento(el.dataset.evento, { destino: el.dataset.destino || '' });
+  });
 
   /* ---------- Menú móvil ---------- */
   const boton = $('.hamburguesa');
@@ -87,7 +113,7 @@
   };
 
   /* ---------- Consulta por WhatsApp ---------- */
-  if (form) {
+  if (form && llegada && salida) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (error) { error.textContent = ''; error.classList.remove('error'); }
@@ -110,6 +136,7 @@
         '¿Me confirman tarifa y disponibilidad? Gracias.'
       ];
 
+      evento('contacto_whatsapp', { destino: 'formulario' });
       const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(lineas.join('\n'))}`;
       window.open(url, '_blank', 'noopener,noreferrer');
     });
@@ -117,7 +144,7 @@
 
   /* ---------- Animación de entrada ---------- */
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias');
+  const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias, .faq details, .politicas');
   if (!reduce && 'IntersectionObserver' in window && objetivos.length) {
     objetivos.forEach((el) => el.classList.add('revelar'));
     const obs = new IntersectionObserver((entradas) => {
