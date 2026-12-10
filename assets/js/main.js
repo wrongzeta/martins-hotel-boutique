@@ -8,6 +8,7 @@
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
 
+  /* ---------- Menú móvil ---------- */
   const boton = $('.hamburguesa');
   const panel = $('#panel-movil');
 
@@ -33,6 +34,7 @@
     });
   }
 
+  /* ---------- Sombra del header ---------- */
   const header = $('.sitio-header');
   if (header) {
     const sombra = () => header.classList.toggle('pegado', window.scrollY > 8);
@@ -40,24 +42,33 @@
     window.addEventListener('scroll', sombra, { passive: true });
   }
 
+  /* ---------- Año del pie ---------- */
   const anio = $('#anio');
   if (anio) anio.textContent = String(new Date().getFullYear());
 
+  /* ---------- Fechas (en hora local, no UTC) ---------- */
   const form = $('#form-reserva');
   const llegada = $('#llegada');
   const salida = $('#salida');
   const error = $('#error-fechas');
 
-  const iso = (d) => d.toISOString().split('T')[0];
+  const pad = (n) => String(n).padStart(2, '0');
+  const isoLocal = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const sumarDias = (valor, n) => {
+    const [a, m, d] = valor.split('-').map(Number);
+    return isoLocal(new Date(a, m - 1, d + n));
+  };
+
   if (llegada && salida) {
-    llegada.min = iso(new Date());
-    salida.min = iso(new Date());
+    const hoy = isoLocal(new Date());
+    llegada.min = hoy;
+    salida.min = sumarDias(hoy, 1);
+
     llegada.addEventListener('change', () => {
       if (!llegada.value) return;
-      const minSalida = new Date(llegada.value);
-      minSalida.setDate(minSalida.getDate() + 1);
-      salida.min = iso(minSalida);
-      if (salida.value && salida.value <= llegada.value) salida.value = iso(minSalida);
+      const minSalida = sumarDias(llegada.value, 1);
+      salida.min = minSalida;
+      if (salida.value && salida.value <= llegada.value) salida.value = minSalida;
     });
   }
 
@@ -67,19 +78,26 @@
     return `${d}/${m}/${a}`;
   };
 
+  const mostrarError = (mensaje, campo) => {
+    if (error) {
+      error.textContent = mensaje;
+      error.classList.add('error');
+    }
+    if (campo) campo.focus();
+  };
+
+  /* ---------- Consulta por WhatsApp ---------- */
   if (form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (error) { error.textContent = ''; error.classList.remove('error'); }
 
       if (!llegada.value || !salida.value) {
-        if (error) { error.textContent = 'Selecciona las fechas de llegada y salida.'; error.classList.add('error'); }
-        llegada.focus();
+        mostrarError('Selecciona las fechas de llegada y salida.', llegada);
         return;
       }
       if (salida.value <= llegada.value) {
-        if (error) { error.textContent = 'La salida debe ser posterior a la llegada.'; error.classList.add('error'); }
-        salida.focus();
+        mostrarError('La salida debe ser posterior a la llegada.', salida);
         return;
       }
 
@@ -97,6 +115,7 @@
     });
   }
 
+  /* ---------- Animación de entrada ---------- */
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias');
   if (!reduce && 'IntersectionObserver' in window && objetivos.length) {
