@@ -299,3 +299,12 @@ html:has(.visor[open]){overflow:hidden}
 .calc-total{display:block;font-family:Fraunces,Georgia,serif;font-size:1.2rem}
 .calc .btn{justify-self:start}
 .promo{padding:10px 20px;text-align:center;background:var(--terracota-osc);color:#fff;font-weight:600;font-size:.9rem}
+
+a.chip{color:inherit;text-decoration:none;transition:background .2s ease,transform .2s ease}
+a.chip:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
+.comodidades .ventaja{position:relative}
+.ver-mas{margin-top:10px;padding:0;border:0;background:none;color:var(--terracota);font-size:.85rem;font-weight:700;cursor:pointer}
+.ver-mas::after{content:"";position:absolute;inset:0;border-radius:var(--radio)}
+.tarjeta .cuerpo > .btn{width:100%}
+.nav a[aria-current],.panel a[aria-current]{color:var(--terracota);border-color:currentColor}
+.hero-in{padding-inline:20px}
