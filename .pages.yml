@@ -1,0 +1,67 @@
+media:
+  input: assets/img
+  output: assets/img
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 3MB
+
+components:
+  temporadas:
+    type: object
+    fields:
+      - { name: baja, label: Temporada baja, type: number, required: true, options: { min: 1000 } }
+      - { name: alta, label: Temporada alta, type: number, required: true, options: { min: 1000 } }
+
+content:
+  - name: contenido
+    label: Precios, fotos y avisos
+    type: file
+    path: data/contenido.json
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: aviso
+        label: Aviso destacado
+        type: object
+        fields:
+          - { name: activo, label: Mostrar aviso, type: boolean }
+          - { name: texto, label: Texto, type: string, options: { maxlength: 120 } }
+      - name: tarifas
+        label: Tarifas por noche
+        type: object
+        fields:
+          - name: ventilador
+            label: Con ventilador
+            type: object
+            fields:
+              - { name: p2, label: "2 personas", component: temporadas }
+              - { name: p3, label: "3 personas", component: temporadas }
+              - { name: p4, label: "4 personas", component: temporadas }
+          - name: aire
+            label: Con aire acondicionado
+            type: object
+            fields:
+              - { name: p2, label: "2 personas", component: temporadas }
+              - { name: p3, label: "3 personas", component: temporadas }
+              - { name: p4, label: "4 personas", component: temporadas }
+      - name: extras
+        label: Servicios adicionales
+        type: object
+        fields:
+          - { name: pasadia, label: Pasadía, type: number, required: true }
+          - { name: cumple, label: Decoración de cumpleaños, type: number, required: true }
+          - { name: romantica, label: Decoración romántica, type: number, required: true }
+      - name: fotos
+        label: Fotos
+        type: object
+        fields:
+          - { name: doble, label: Habitación Doble, type: image, required: true }
+          - { name: pareja, label: Habitación Pareja, type: image, required: true }
+          - { name: familiar, label: Habitación Familiar, type: image, required: true }
+          - { name: piscina, label: Piscina de día, type: image, required: true }
+          - { name: atardecer, label: Atardecer, type: image, required: true }
+          - { name: bar, label: Bar, type: image, required: true }
+          - { name: fachada, label: Fachada de noche, type: image, required: true }
+          - { name: terraza, label: Terraza y piscina, type: image, required: true }
+          - { name: parqueadero, label: Parqueadero, type: image, required: true }

@@ -1,0 +1,27 @@
+{
+  "aviso": { "activo": false, "texto": "Reserva tu fin de año con nosotros." },
+  "tarifas": {
+    "ventilador": {
+      "p2": { "baja": 136850, "alta": 154700 },
+      "p3": { "baja": 190400, "alta": 208250 },
+      "p4": { "baja": 238000, "alta": 255850 }
+    },
+    "aire": {
+      "p2": { "baja": 154700, "alta": 172550 },
+      "p3": { "baja": 208250, "alta": 226100 },
+      "p4": { "baja": 255850, "alta": 273700 }
+    }
+  },
+  "extras": { "pasadia": 75000, "cumple": 70000, "romantica": 85000 },
+  "fotos": {
+    "doble": "assets/img/habitacion-doble.jpg",
+    "pareja": "assets/img/habitacion-especial.jpg",
+    "familiar": "assets/img/habitacion-familiar.jpg",
+    "piscina": "assets/img/piscina-dia.jpg",
+    "atardecer": "assets/img/piscina-atardecer.jpg",
+    "bar": "assets/img/bar-noche.jpg",
+    "fachada": "assets/img/fachada-noche.jpg",
+    "terraza": "assets/img/terraza-piscina-noche.jpg",
+    "parqueadero": "assets/img/parqueadero.jpg"
+  }
+}

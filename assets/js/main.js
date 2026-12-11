@@ -142,6 +142,82 @@
     });
   }
 
+  /* ---------- Visor de fotos ---------- */
+  const fotos = document.querySelectorAll('.media img, .galeria img');
+
+  if (fotos.length && 'HTMLDialogElement' in window) {
+    const visor = document.createElement('dialog');
+    visor.className = 'visor';
+    visor.setAttribute('aria-label', 'Visor de fotos');
+    visor.innerHTML = `
+      <button type="button" class="visor-btn visor-cerrar" aria-label="Cerrar">×</button>
+      <figure class="visor-figura"><img alt=""></figure>
+      <div class="visor-barra">
+        <button type="button" class="visor-btn" data-paso="-1" aria-label="Foto anterior">‹</button>
+        <p aria-live="polite"></p>
+        <button type="button" class="visor-btn" data-paso="1" aria-label="Foto siguiente">›</button>
+      </div>`;
+    document.body.appendChild(visor);
+
+    const figura = $('.visor-figura', visor);
+    const grande = $('img', visor);
+    const pie = $('p', visor);
+    let grupo = [];
+    let actual = 0;
+
+    const titulo = (img) => {
+      const bloque = img.closest('figure, .tarjeta');
+      const texto = bloque && $('figcaption, h3', bloque);
+      return texto ? texto.textContent.trim() : img.alt;
+    };
+
+    const mostrar = (i) => {
+      actual = (i + grupo.length) % grupo.length;
+      const img = grupo[actual];
+      grande.src = img.dataset.grande || img.src;
+      grande.alt = img.alt;
+      pie.textContent = `${titulo(img)} · ${actual + 1} de ${grupo.length}`;
+    };
+
+    fotos.forEach((img) => {
+      const ampliar = document.createElement('button');
+      ampliar.type = 'button';
+      ampliar.className = 'ampliar';
+      ampliar.setAttribute('aria-label', `Ampliar foto: ${img.alt}`);
+      img.before(ampliar);
+      ampliar.append(img);
+
+      ampliar.addEventListener('click', () => {
+        grupo = [...img.closest('section').querySelectorAll('.ampliar img')];
+        mostrar(grupo.indexOf(img));
+        visor.showModal();
+        evento('ver_foto', { destino: img.getAttribute('src') });
+      });
+    });
+
+    visor.addEventListener('click', (e) => {
+      const paso = e.target.closest('[data-paso]');
+      if (paso) mostrar(actual + Number(paso.dataset.paso));
+      else if (e.target === figura || e.target.closest('.visor-cerrar')) visor.close();
+    });
+
+    visor.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') mostrar(actual - 1);
+      if (e.key === 'ArrowRight') mostrar(actual + 1);
+    });
+
+    let inicioX = null;
+    figura.addEventListener('touchstart', (e) => {
+      inicioX = e.touches.length === 1 ? e.touches[0].clientX : null;
+    }, { passive: true });
+    figura.addEventListener('touchend', (e) => {
+      if (inicioX === null) return;
+      const dx = e.changedTouches[0].clientX - inicioX;
+      if (Math.abs(dx) > 50) mostrar(actual + (dx < 0 ? 1 : -1));
+      inicioX = null;
+    }, { passive: true });
+  }
+
   /* ---------- Animación de entrada ---------- */
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const objetivos = document.querySelectorAll('.tarjeta, .serv, .galeria figure, .ventaja, .distancias, .faq details, .politicas');
