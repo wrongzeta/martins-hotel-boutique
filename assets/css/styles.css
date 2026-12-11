@@ -41,12 +41,14 @@ button{font:inherit}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;transition:background .2s ease,transform .2s ease,color .2s ease}
 .btn--primario{background:var(--terracota);color:#fff}
 .btn--primario:hover{background:var(--terracota-osc)}
-.btn--fantasma{border-color:var(--linea);color:var(--tinta)}
+.btn--fantasma{border-color:var(--linea);color:var(--tinta);background:transparent}
 .btn--fantasma:hover{background:var(--arena-2)}
 .btn--wa{background:var(--verde);color:#fff}
 .btn--wa:hover{background:#2C3830}
 
 .chip{font-size:.76rem;font-weight:600;letter-spacing:.04em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:7px 12px;border-radius:999px}
+a.chip{color:inherit;text-decoration:none;transition:background .2s ease,transform .2s ease}
+a.chip:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
 
 .sitio-header{position:sticky;top:0;z-index:60;background:rgba(247,240,231,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea);transition:box-shadow .2s ease}
 .sitio-header.pegado{box-shadow:0 8px 24px -18px rgba(36,28,24,.6)}
@@ -71,12 +73,15 @@ button{font:inherit}
 .panel.abierto{display:block}
 .panel ul{list-style:none;margin:0;padding:8px 20px 18px}
 .panel a{display:block;padding:13px 0;text-decoration:none;font-weight:500;border-bottom:1px solid var(--linea)}
+.nav a[aria-current],.panel a[aria-current]{color:var(--terracota);border-color:currentColor}
+
+.promo{padding:10px 20px;text-align:center;background:var(--terracota-osc);color:#fff;font-weight:600;font-size:.9rem}
 
 /* ---------- Hero: foto suavizada (oculta el pixelado) ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}
 .hero::before{content:"";position:absolute;inset:-24px;z-index:0;background:url("../img/hero-terraza.jpg") center/cover no-repeat;filter:blur(7px);transform:scale(1.05)}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(24,17,13,.66),rgba(24,17,13,.5) 45%,rgba(24,17,13,.88))}
-.hero-in{position:relative;z-index:2;padding:56px 0 40px}
+.hero-in{position:relative;z-index:2;padding:56px 20px 40px}
 .hero .eyebrow{color:#F2D3BE}
 .hero h1{font-size:clamp(2.3rem,8.5vw,4.2rem);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.28)}
 .hero-texto > p:not(.eyebrow){max-width:46ch;color:#F4E7DC;margin-top:16px}
@@ -98,12 +103,14 @@ button{font:inherit}
 .separador::before,.separador::after{content:"";flex:1;height:1px;background:var(--linea)}
 .separador + .btn{margin-top:10px}
 
+/* ---------- Habitaciones ---------- */
 .habitaciones{background:var(--blanco)}
 .rejilla{display:grid;gap:22px;margin-top:34px}
 .tarjeta{display:flex;flex-direction:column;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
 .tarjeta:hover{transform:translateY(-3px);box-shadow:var(--sombra)}
 .media{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--arena-2)}
 .media img{width:100%;height:100%;object-fit:cover}
+.habitaciones .tarjeta:nth-child(2) .media img{object-position:center top}
 .etiqueta{position:absolute;left:10px;bottom:10px;background:var(--tinta);color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:6px;pointer-events:none}
 .cuerpo{display:flex;flex-direction:column;gap:10px;padding:18px;flex:1}
 .cuerpo h3{font-size:1.22rem}
@@ -115,7 +122,9 @@ button{font:inherit}
 .precio b{font-family:Fraunces,serif;font-size:1.28rem}
 .precio small{font-size:.72rem;color:var(--tinta-2)}
 .precio a{font-size:.82rem;font-weight:700;color:var(--terracota);text-decoration:none;border-bottom:1px solid currentColor}
+.tarjeta .cuerpo > .btn{width:100%}
 
+/* ---------- Piscina y galería ---------- */
 .piscina{background:var(--tinta);color:#fff}
 .piscina .bajada{color:#D9C9BB}
 .piscina .eyebrow{color:var(--oro)}
@@ -143,9 +152,13 @@ button{font:inherit}
 .visor-cerrar{position:absolute;top:12px;right:12px;z-index:1}
 html:has(.visor[open]){overflow:hidden}
 
+/* ---------- Servicios y comodidades ---------- */
 .comodidades{background:var(--arena)}
-.comodidades .ventaja{background:var(--blanco)}
+.comodidades .ventaja{position:relative;background:var(--blanco)}
+.ver-mas{margin-top:10px;padding:0;border:0;background:none;color:var(--terracota);font-size:.85rem;font-weight:700;cursor:pointer}
+.ver-mas::after{content:"";position:absolute;inset:0;border-radius:var(--radio)}
 
+/* ---------- Tarifas ---------- */
 .servicios{background:var(--arena-2)}
 .tabla-envoltura{margin-top:28px;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;background:var(--blanco)}
 .tarifas-tabla{width:100%;border-collapse:collapse;font-size:.9rem}
@@ -159,6 +172,13 @@ html:has(.visor[open]){overflow:hidden}
 .tarifas-tabla td b{font-family:Fraunces,serif;font-size:1rem}
 
 .notas{display:grid;gap:6px;margin-top:14px;font-size:.78rem;color:var(--tinta-2)}
+
+.calc{display:grid;gap:14px;margin-top:30px;padding:20px;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio)}
+.calc[hidden]{display:none}
+.calc h3{font-size:1.2rem}
+.calc-total{display:block;font-family:Fraunces,Georgia,serif;font-size:1.2rem}
+.calc .btn{justify-self:start}
+
 .serv{background:var(--blanco);border:1px solid #E0CDB6;border-radius:14px;padding:18px}
 .serv h3{font-size:1.05rem;margin-bottom:6px}
 .serv p{font-size:.85rem;color:var(--tinta-2)}
@@ -274,7 +294,7 @@ html:has(.visor[open]){overflow:hidden}
   .nav{display:block}
   .hamburguesa{display:none}
   .panel{display:none !important}
-  .hero-in{padding:86px 0 64px}
+  .hero-in{padding:86px 20px 64px}
   .hero-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
   .reserva{margin-top:0}
   .rejilla--3{grid-template-columns:repeat(3,1fr)}
@@ -290,21 +310,3 @@ html:has(.visor[open]){overflow:hidden}
   *,*::before,*::after{transition:none !important;animation:none !important}
   .revelar{opacity:1;transform:none}
 }
-
-.habitaciones .tarjeta:nth-child(2) .media img{object-position:center top}
-
-.calc{display:grid;gap:14px;margin-top:30px;padding:20px;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio)}
-.calc[hidden]{display:none}
-.calc h3{font-size:1.2rem}
-.calc-total{display:block;font-family:Fraunces,Georgia,serif;font-size:1.2rem}
-.calc .btn{justify-self:start}
-.promo{padding:10px 20px;text-align:center;background:var(--terracota-osc);color:#fff;font-weight:600;font-size:.9rem}
-
-a.chip{color:inherit;text-decoration:none;transition:background .2s ease,transform .2s ease}
-a.chip:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
-.comodidades .ventaja{position:relative}
-.ver-mas{margin-top:10px;padding:0;border:0;background:none;color:var(--terracota);font-size:.85rem;font-weight:700;cursor:pointer}
-.ver-mas::after{content:"";position:absolute;inset:0;border-radius:var(--radio)}
-.tarjeta .cuerpo > .btn{width:100%}
-.nav a[aria-current],.panel a[aria-current]{color:var(--terracota);border-color:currentColor}
-.hero-in{padding-inline:20px}
