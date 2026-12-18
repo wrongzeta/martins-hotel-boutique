@@ -29,16 +29,17 @@ Guarda cada foto en `assets/img/` con estos nombres exactos y medidas recomendad
 
 | Archivo | Uso | Medida |
 |---|---|---|
-| hero-terraza.jpg | Fondo del hero | 1600x1200, menos de 350 KB |
+| hero-atardecer.jpg | Fondo del hero (desenfoque 3px) | 1200x900, menos de 350 KB |
 | habitacion-doble.jpg | Tarjeta doble | 900x620 |
 | habitacion-especial.jpg | Tarjeta pareja | 900x620 |
 | habitacion-familiar.jpg | Tarjeta familiar | 900x620 |
 | piscina-dia.jpg | Galería día | 900x1200 |
 | piscina-atardecer.jpg | Galería atardecer | 900x1200 |
+| piscina-anochecer.jpg | Galería anochecer | 900x1200 |
 | bar-noche.jpg | Galería bar | 900x1200 |
 | og-portada.jpg | Vista previa al compartir | 1200x630 |
 
-Para el fondo del hero, descomentar la línea `background:url(...)` en la sección Hero del CSS y borrar el degradado.
+El fondo del hero se define en `.hero::before` del CSS. `hero-terraza.jpg` queda sin uso y se puede borrar cuando llegue una foto de día derecha.
 
 ## Convenciones
 
@@ -49,6 +50,9 @@ Para el fondo del hero, descomentar la línea `background:url(...)` en la secci�
 
 ## Pendientes antes de publicar
 
+Lo que falta pedir al propietario está en `PENDIENTES-PROPIETARIO.md`.
+
+
 - [ ] Dominio definitivo: `canonical`, `og:url`, `og:image`, JSON-LD, y quitar "dominio provisional" del footer
 - [ ] Fotos adicionales de la galería (zona social, baños, fachada, bar de día)
 - [ ] Servicios reales del hotel (wifi, parqueadero, recepción, TV, nevera)
@@ -57,4 +61,4 @@ Para el fondo del hero, descomentar la línea `background:url(...)` en la secci�
 - [ ] Validar Lobby: tarifas, anticipo del 50% y medios de pago
 - [ ] Tiempos a Piscilago, Lagosol y Playa Hawai (hoy sin minutos)
 - [ ] Revisión legal de la política de datos
-- [ ] Confirmar el RNT 83846 en la consulta pública
+- [ ] Confirmar el RNT 83846 en la consulta pública
