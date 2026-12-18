@@ -55,6 +55,7 @@ function aplicarFotos(fotos) {
     familiar: 'habitacion-familiar',
     piscina: 'piscina-dia',
     atardecer: 'piscina-atardecer',
+    anochecer: 'piscina-anochecer',
     bar: 'bar-noche',
     fachada: 'fachada-noche',
     terraza: 'terraza-piscina-noche',
@@ -131,4 +132,4 @@ if (datos) {
   aplicarFotos(fotos);
   mostrarAviso(aviso);
   iniciarCalculadora(tarifas, extras);
-}
+}

@@ -9,7 +9,7 @@ const destinos = {
   'Aire acondicionado': '#tarifas',
   'Desayuno incluido': '.faq details:nth-of-type(1)',
   'Parqueadero cubierto': '.galeria--ancha figure:nth-child(3)',
-  'Bar y coctelería': '.galeria:not(.galeria--ancha) figure:nth-child(3)',
+  'Bar y coctelería': '.galeria--4 figure:nth-child(4)',
   'Baño privado': '#habitaciones',
   'Zona social': '.galeria--ancha figure:nth-child(2)',
   'Pasadía': '.serv:nth-child(1)',
@@ -94,4 +94,4 @@ const observador = new IntersectionObserver((entradas) => {
   });
 }, { rootMargin: '-40% 0px -55% 0px' });
 
-$$('main > section[id]').forEach((seccion) => observador.observe(seccion));
+$$('main > section[id]').forEach((seccion) => observador.observe(seccion));

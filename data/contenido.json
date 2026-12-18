@@ -44,9 +44,10 @@
     "familiar": "assets/img/habitacion-familiar.jpg",
     "piscina": "assets/img/piscina-dia.jpg",
     "atardecer": "assets/img/piscina-atardecer.jpg",
+    "anochecer": "assets/img/piscina-anochecer.jpg",
     "bar": "assets/img/bar-noche.jpg",
     "fachada": "assets/img/fachada-noche.jpg",
     "terraza": "assets/img/terraza-piscina-noche.jpg",
     "parqueadero": "assets/img/parqueadero.jpg"
   }
-}
+}

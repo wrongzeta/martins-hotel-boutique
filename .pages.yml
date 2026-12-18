@@ -61,7 +61,8 @@ content:
           - { name: familiar, label: Habitación Familiar, type: image, required: true }
           - { name: piscina, label: Piscina de día, type: image, required: true }
           - { name: atardecer, label: Atardecer, type: image, required: true }
+          - { name: anochecer, label: Piscina al anochecer, type: image, required: true }
           - { name: bar, label: Bar, type: image, required: true }
           - { name: fachada, label: Fachada de noche, type: image, required: true }
           - { name: terraza, label: Terraza y piscina, type: image, required: true }
-          - { name: parqueadero, label: Parqueadero, type: image, required: true }
+          - { name: parqueadero, label: Parqueadero, type: image, required: true }

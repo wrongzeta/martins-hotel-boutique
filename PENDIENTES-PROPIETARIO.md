@@ -1,0 +1,80 @@
+# Pendientes del propietario — Martin's Hotel Boutique
+
+Lo que falta para cerrar el sitio. Marcar con [x] lo recibido.
+
+## Cómo enviar fotos y videos
+
+- Enviar por WhatsApp **como documento** (clip → Documento), no como foto: así no se pierde calidad.
+- Celular en **horizontal** salvo que se pida vertical. Lente limpio, luz natural o todas las luces encendidas.
+- Sin marca de fecha en la imagen (desactivar la marca de agua de la cámara).
+- Sin huéspedes reconocibles. Si aparecen personas, se necesita su autorización por escrito (Ley 1581).
+- Habitaciones con cama tendida, sin maletas, objetos personales ni cables a la vista.
+
+## 1. Fotos
+
+| # | Foto | Para qué | Estado |
+|---|---|---|---|
+| 1 | Piscina de día, cámara derecha (la actual está inclinada), horizontal y vertical | Galería y portada | [ ] |
+| 2 | Habitación Doble con ventilador: 2–3 ángulos, horizontal | Tarjeta de habitación | [ ] |
+| 3 | Habitación Doble con aire acondicionado: 2–3 ángulos, horizontal | Tarjeta de habitación | [ ] |
+| 4 | Habitación Pareja **sin** decoración, horizontal (la actual es vertical y solo muestra la decoración) | Tarjeta de habitación | [ ] |
+| 5 | Habitación Familiar, horizontal y mostrando todas las camas (la actual es vertical) | Tarjeta de habitación | [ ] |
+| 6 | Baño de una habitación | Galería / servicios | [ ] |
+| 7 | Desayuno servido y lugar donde se sirve | Servicios | [ ] |
+| 8 | Zona social (hoy no hay foto propia) | Servicios | [ ] |
+| 9 | Bar de día y 2–3 cócteles servidos | Galería bar | [ ] |
+| 10 | Fachada de día y entrada del hotel | Galería / cómo llegar | [ ] |
+| 11 | Recepción | Galería | [ ] |
+| 12 | Fachada de noche en buena resolución (la actual sale de un video y se ve borrosa) | Galería | [ ] |
+| 13 | Decoración de cumpleaños montada en la zona social | Servicios adicionales | [ ] |
+| 14 | Vista desde la terraza de día | Galería | [ ] |
+
+Recibidas el 16-dic-2026: piscina al atardecer y piscina al anochecer (ya publicadas).
+
+## 2. Videos
+
+- [ ] Recorrido vertical de 15–30 s: entrada → terraza y piscina → habitación → bar (para redes y la página).
+- [ ] Toma horizontal de 10–15 s de la piscina con la vista, cámara quieta (para fondo de portada).
+- [ ] Autorización para usar los 2 videos del 5-dic (hoy están en la carpeta del sitio pero no se muestran porque la calidad es baja, 848x480).
+
+## 3. Información del hotel
+
+### Estadía y políticas
+- [ ] Hora de entrada (check-in) y de salida (check-out). ¿Se permite entrada temprana o salida tarde, y con qué costo?
+- [ ] Política de cancelación y reprogramación: plazos y qué pasa con el anticipo del 50%.
+- [ ] Niños: desde qué edad pagan y cuánto. ¿Cuna disponible?
+- [ ] Mascotas: ¿se aceptan? Tamaño, costo y condiciones.
+- [ ] Visitantes: ¿se permiten? ¿Pagan pasadía?
+- [ ] Horario de la piscina y del bar.
+
+### Habitaciones y tarifas
+- [ ] Cuántas habitaciones hay de cada tipo y tipo de camas en cada una.
+- [ ] Qué habitaciones tienen ventilador y cuáles aire acondicionado (la Pareja y la Familiar, ¿solo con aire?).
+- [ ] Tarifa para 1 persona (el formulario permite elegir 1 huésped).
+- [ ] Tarifas 2027 y fechas exactas de temporada alta 2027.
+- [ ] Confirmar que los precios incluyen IVA.
+
+### Servicios
+- [ ] Qué incluye el desayuno y en qué horario se sirve.
+- [ ] Wifi, TV, nevera o minibar, agua caliente, toallas de piscina, recepción 24 horas: cuáles sí.
+- [ ] Parqueadero: número de cupos, costo, ¿reciben motos?
+- [ ] Pasadía: días y horario, y si el almuerzo a la carta se paga aparte.
+
+### Reservas y pagos
+- [ ] Confirmar que el motor de reservas Lobby está activo, con tarifas cargadas y el anticipo del 50%.
+- [ ] Datos públicos para el anticipo: banco, tipo de cuenta, titular, Nequi/Daviplata, o link de pago. Nunca contraseñas ni claves.
+- [ ] Confirmar si aceptan tarjeta y PSE en el hotel.
+
+### Ubicación
+- [ ] Tiempo en carro desde el hotel a Piscilago, Compensar Lagosol, Playa Hawai y los parques de Melgar.
+- [ ] Indicación de cómo llegar desde Bogotá (punto de referencia para entrar).
+
+### Contacto y legal
+- [ ] Correo electrónico del hotel y horario de atención por WhatsApp.
+- [ ] Copia del certificado del RNT 83846 vigente.
+- [ ] Responsable y correo para solicitudes de datos personales (política de datos, Ley 1581).
+- [ ] Autorización para mostrar 3–4 opiniones reales de Google en la página.
+- [ ] Logo en archivo original (AI, PDF o SVG), si existe.
+
+### Dominio
+- [ ] Acceso al dominio martinshotelboutique.com en GoDaddy: agregar a la persona de soporte como **delegado** de la cuenta. No enviar usuario ni contraseña por chat.
