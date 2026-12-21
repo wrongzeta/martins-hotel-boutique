@@ -14,34 +14,36 @@ Lo que falta para cerrar el sitio. Marcar con [x] lo recibido.
 
 | # | Foto | Para qué | Estado |
 |---|---|---|---|
-| 1 | Piscina de día, cámara derecha (la actual está inclinada), horizontal y vertical | Galería y portada | [ ] |
+| 1 | Piscina de día, cámara derecha (la actual está inclinada), horizontal y vertical | Galería y portada | [x] 19-dic |
 | 2 | Habitación Doble con ventilador: 2–3 ángulos, horizontal | Tarjeta de habitación | [ ] |
 | 3 | Habitación Doble con aire acondicionado: 2–3 ángulos, horizontal | Tarjeta de habitación | [ ] |
 | 4 | Habitación Pareja **sin** decoración, horizontal (la actual es vertical y solo muestra la decoración) | Tarjeta de habitación | [ ] |
 | 5 | Habitación Familiar, horizontal y mostrando todas las camas (la actual es vertical) | Tarjeta de habitación | [ ] |
 | 6 | Baño de una habitación | Galería / servicios | [ ] |
 | 7 | Desayuno servido y lugar donde se sirve | Servicios | [ ] |
-| 8 | Zona social (hoy no hay foto propia) | Servicios | [ ] |
-| 9 | Bar de día y 2–3 cócteles servidos | Galería bar | [ ] |
+| 8 | Zona social (hoy no hay foto propia) | Servicios | [x] 19-dic |
+| 9 | Bar de día y 2–3 cócteles servidos | Galería bar | Bar de día [x] 19-dic · cócteles [ ] |
 | 10 | Fachada de día y entrada del hotel | Galería / cómo llegar | [ ] |
 | 11 | Recepción | Galería | [ ] |
 | 12 | Fachada de noche en buena resolución (la actual sale de un video y se ve borrosa) | Galería | [ ] |
 | 13 | Decoración de cumpleaños montada en la zona social | Servicios adicionales | [ ] |
-| 14 | Vista desde la terraza de día | Galería | [ ] |
+| 14 | Vista desde la terraza de día | Galería | [x] 19-dic |
 
 Recibidas el 16-dic-2026: piscina al atardecer y piscina al anochecer (ya publicadas).
+Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (publicadas 4) y un video de recorrido.
 
 ## 2. Videos
 
-- [ ] Recorrido vertical de 15–30 s: entrada → terraza y piscina → habitación → bar (para redes y la página).
+- [x] Recorrido vertical de la terraza (19-dic, publicado). Pendiente: uno que incluya entrada y habitación, en mayor resolución.
 - [ ] Toma horizontal de 10–15 s de la piscina con la vista, cámara quieta (para fondo de portada).
 - [ ] Autorización para usar los 2 videos del 5-dic (hoy están en la carpeta del sitio pero no se muestran porque la calidad es baja, 848x480).
 
 ## 3. Información del hotel
 
 ### Estadía y políticas
-- [ ] Hora de entrada (check-in) y de salida (check-out). ¿Se permite entrada temprana o salida tarde, y con qué costo?
-- [ ] Política de cancelación y reprogramación: plazos y qué pasa con el anticipo del 50%.
+- [x] Hora de entrada y de salida: "al mediodía" (nota de voz 18-dic). Confirmar hora exacta de ingreso (¿12:00 m. o 1:00 p.m.?).
+- [ ] ¿Se permite entrada temprana o salida tarde, y con qué costo?
+- [x] Cancelación (nota de voz 18-dic): con mínimo 8 días de anticipación se traslada la reserva a otra fecha; no hay devolución de dinero. Confirmar qué pasa si se cancela con menos de 8 días.
 - [ ] Niños: desde qué edad pagan y cuánto. ¿Cuna disponible?
 - [ ] Mascotas: ¿se aceptan? Tamaño, costo y condiciones.
 - [ ] Visitantes: ¿se permiten? ¿Pagan pasadía?
@@ -78,3 +80,18 @@ Recibidas el 16-dic-2026: piscina al atardecer y piscina al anochecer (ya public
 
 ### Dominio
 - [ ] Acceso al dominio martinshotelboutique.com en GoDaddy: agregar a la persona de soporte como **delegado** de la cuenta. No enviar usuario ni contraseña por chat.
+
+## 4. Propuestas enviadas para aprobación (21-dic-2026)
+
+Basadas en lo que publican otros hoteles de Girardot, Flandes y Melgar. No se publican hasta que el propietario las apruebe.
+
+- [ ] Reprogramación: una vez, sujeta a disponibilidad; si la nueva fecha es de temporada alta se paga la diferencia.
+- [ ] No llegada sin aviso: se pierde el anticipo.
+- [ ] Niños: menores de 4 años no pagan compartiendo cama; desde los 4 años pagan como persona adicional.
+- [ ] Menores de edad: ingreso con documento del menor y de los padres o acudiente; código de conducta contra la ESCNNA publicado.
+- [ ] Piscina: menores siempre con un adulto; horario por definir.
+- [ ] Mascotas: definir si se aceptan, tamaño y costo.
+- [ ] Visitantes: pagan pasadía.
+- [ ] Salida tarde: según disponibilidad y con costo.
+- [ ] No fumar dentro de las habitaciones.
+- [ ] Revisión con asesor: política de no devolución frente al derecho de retracto en reservas en línea.

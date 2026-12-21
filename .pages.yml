@@ -63,6 +63,9 @@ content:
           - { name: atardecer, label: Atardecer, type: image, required: true }
           - { name: anochecer, label: Piscina al anochecer, type: image, required: true }
           - { name: bar, label: Bar, type: image, required: true }
+          - { name: vistaDia, label: Piscina con vista (día), type: image, required: true }
+          - { name: terrazaDia, label: Zona social en la terraza (día), type: image, required: true }
+          - { name: barDia, label: Bar de día, type: image, required: true }
           - { name: fachada, label: Fachada de noche, type: image, required: true }
           - { name: terraza, label: Terraza y piscina, type: image, required: true }
-          - { name: parqueadero, label: Parqueadero, type: image, required: true }
+          - { name: parqueadero, label: Parqueadero, type: image, required: true }

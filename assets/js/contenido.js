@@ -57,6 +57,9 @@ function aplicarFotos(fotos) {
     atardecer: 'piscina-atardecer',
     anochecer: 'piscina-anochecer',
     bar: 'bar-noche',
+    vistaDia: 'piscina-vista-dia',
+    terrazaDia: 'terraza-dia',
+    barDia: 'bar-dia',
     fachada: 'fachada-noche',
     terraza: 'terraza-piscina-noche',
     parqueadero: 'parqueadero'
@@ -132,4 +135,4 @@ if (datos) {
   aplicarFotos(fotos);
   mostrarAviso(aviso);
   iniciarCalculadora(tarifas, extras);
-}
+}

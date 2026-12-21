@@ -36,6 +36,12 @@ Guarda cada foto en `assets/img/` con estos nombres exactos y medidas recomendad
 | piscina-dia.jpg | Galería día | 900x1200 |
 | piscina-atardecer.jpg | Galería atardecer | 900x1200 |
 | piscina-anochecer.jpg | Galería anochecer | 900x1200 |
+| piscina-vista-dia.jpg | Galería de día | 1280x720 |
+| terraza-dia.jpg | Galería de día (zona social) | 1280x720 |
+| bar-dia.jpg | Galería de día | 1280x720 |
+| recorrido-poster.jpg | Portada del video de recorrido | 480x860 |
+
+Video: `assets/video/recorrido-terraza.mp4` (480x860, sin audio, ~6 MB, `preload="none"`). Los dos videos `WhatsApp Video 2026-12-05...` no se usan en la página.
 | bar-noche.jpg | Galería bar | 900x1200 |
 | og-portada.jpg | Vista previa al compartir | 1200x630 |
 
@@ -61,4 +67,4 @@ Lo que falta pedir al propietario está en `PENDIENTES-PROPIETARIO.md`.
 - [ ] Validar Lobby: tarifas, anticipo del 50% y medios de pago
 - [ ] Tiempos a Piscilago, Lagosol y Playa Hawai (hoy sin minutos)
 - [ ] Revisión legal de la política de datos
-- [ ] Confirmar el RNT 83846 en la consulta pública
+- [ ] Confirmar el RNT 83846 en la consulta pública

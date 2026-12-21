@@ -46,8 +46,11 @@
     "atardecer": "assets/img/piscina-atardecer.jpg",
     "anochecer": "assets/img/piscina-anochecer.jpg",
     "bar": "assets/img/bar-noche.jpg",
+    "vistaDia": "assets/img/piscina-vista-dia.jpg",
+    "terrazaDia": "assets/img/terraza-dia.jpg",
+    "barDia": "assets/img/bar-dia.jpg",
     "fachada": "assets/img/fachada-noche.jpg",
     "terraza": "assets/img/terraza-piscina-noche.jpg",
     "parqueadero": "assets/img/parqueadero.jpg"
   }
-}
+}
