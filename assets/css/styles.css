@@ -76,6 +76,7 @@ a.chip:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
 .nav a[aria-current],.panel a[aria-current]{color:var(--terracota);border-color:currentColor}
 
 .promo{padding:10px 20px;text-align:center;background:var(--terracota-osc);color:#fff;font-weight:600;font-size:.9rem}
+.promo a{color:#fff;white-space:nowrap;text-underline-offset:3px}
 
 /* ---------- Hero: foto suavizada (oculta el pixelado) ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(160deg,#3B2A22,#7A4630 55%,var(--terracota))}

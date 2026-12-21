@@ -80,7 +80,19 @@ function mostrarAviso(aviso) {
   if (!aviso.activo || !aviso.texto) return;
   const p = document.createElement('p');
   p.className = 'promo';
-  p.textContent = aviso.texto;
+  p.textContent = `${aviso.texto} `;
+
+  const wa = $('.wa-flotante');
+  if (wa) {
+    const enlace = document.createElement('a');
+    enlace.href = `${wa.href.split('?')[0]}?text=${encodeURIComponent(`Hola, vi el aviso en la página: ${aviso.texto} Quiero consultar disponibilidad.`)}`;
+    enlace.target = '_blank';
+    enlace.rel = 'noopener noreferrer';
+    enlace.dataset.evento = 'contacto_whatsapp';
+    enlace.dataset.destino = 'aviso';
+    enlace.textContent = 'Consultar →';
+    p.append(enlace);
+  }
   $('main')?.prepend(p);
 }
 
