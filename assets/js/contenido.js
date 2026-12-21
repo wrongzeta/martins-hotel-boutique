@@ -96,48 +96,6 @@ function mostrarAviso(aviso) {
   $('main')?.prepend(p);
 }
 
-function iniciarCalculadora(tarifas, extras) {
-  const calc = $('#calculadora');
-  const wa = $('.wa-flotante');
-  if (!calc || !wa) return;
-
-  const salida = calc.querySelector('output');
-  const enlace = calc.querySelector('a');
-  const base = wa.href.split('?')[0];
-  const texto = (id) => $(id).selectedOptions[0].text;
-
-  const calcular = () => {
-    const noche = tarifas[$('#c-clima').value]?.[$('#c-personas').value]?.[$('#c-temporada').value];
-    const noches = Math.min(30, Math.max(1, Number.parseInt($('#c-noches').value, 10) || 1));
-    const clave = $('#c-extra').value;
-    const extra = clave ? extras[clave] : 0;
-
-    if (!valido(noche) || (clave && !valido(extra))) {
-      salida.textContent = 'Consulta este valor por WhatsApp.';
-      enlace.href = base;
-      return;
-    }
-
-    const total = noche * noches + extra;
-    salida.textContent = `Total estimado: ${cop(total)} · Anticipo del 50%: ${cop(total / 2)}`;
-
-    const mensaje = [
-      'Hola, quiero consultar disponibilidad:',
-      `• Personas: ${texto('#c-personas')}`,
-      `• Clima: ${texto('#c-clima')}`,
-      `• Temporada: ${texto('#c-temporada')}`,
-      `• Noches: ${noches}`,
-      `• Decoración: ${texto('#c-extra')}`,
-      `• Total estimado: ${cop(total)}`
-    ].join('\n');
-    enlace.href = `${base}?text=${encodeURIComponent(mensaje)}`;
-  };
-
-  calc.hidden = false;
-  calc.addEventListener('input', calcular);
-  calcular();
-}
-
 const datos = await cargarDatos();
 
 if (datos) {
@@ -146,5 +104,4 @@ if (datos) {
   aplicarExtras(extras);
   aplicarFotos(fotos);
   mostrarAviso(aviso);
-  iniciarCalculadora(tarifas, extras);
 }

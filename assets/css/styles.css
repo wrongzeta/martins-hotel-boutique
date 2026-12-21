@@ -197,11 +197,6 @@ html:has(.visor[open]){overflow:hidden}
 
 .notas{display:grid;gap:6px;margin-top:14px;font-size:.78rem;color:var(--tinta-2)}
 
-.calc{display:grid;gap:14px;margin-top:30px;padding:20px;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio)}
-.calc[hidden]{display:none}
-.calc h3{font-size:1.2rem}
-.calc-total{display:block;font-family:Fraunces,Georgia,serif;font-size:1.2rem}
-.calc .btn{justify-self:start}
 
 .serv{background:var(--blanco);border:1px solid #E0CDB6;border-radius:14px;padding:18px}
 .serv h3{font-size:1.05rem;margin-bottom:6px}
@@ -225,6 +220,9 @@ html:has(.visor[open]){overflow:hidden}
 .faq summary::after{content:"+";flex:0 0 auto;color:var(--terracota);font-size:1.4rem;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq details p{padding:0 0 16px;font-size:.92rem;color:var(--tinta-2)}
+.faq details ul{margin:-6px 0 16px;padding-left:20px;font-size:.92rem;color:var(--tinta-2)}
+.faq details li{margin:4px 0}
+.faq details ul + p{padding-top:0}
 .politicas{margin-top:0}
 .politicas ul{display:grid;gap:10px;list-style:none;margin:0;padding:0;font-size:.88rem;color:var(--tinta-2)}
 .politicas strong{color:var(--tinta)}

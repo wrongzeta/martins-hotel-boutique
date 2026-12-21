@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Martin's Hotel Boutique | Flandes, Tolima — Piscina en terraza</title>
-  <meta name="description" content="Hotel boutique en Flandes, Tolima, con piscina en terraza, bar y parqueadero cubierto. A menos de 100 km de Bogotá. Desayuno incluido.">
+  <meta name="description" content="Hotel boutique en Flandes, Tolima, con piscina en terraza, bar, parqueadero cubierto incluido y pet friendly. A menos de 100 km de Bogotá. Desayuno incluido.">
   <meta name="theme-color" content="#241C18">
   <link rel="canonical" href="https://www.martinshotelboutique.com/">
   <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
@@ -59,8 +59,10 @@
       { "@type": "LocationFeatureSpecification", "name": "Piscina", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Desayuno incluido", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Parqueadero cubierto", "value": true }
-    ]
+      { "@type": "LocationFeatureSpecification", "name": "Parqueadero cubierto incluido", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wifi gratis", "value": true }
+    ],
+    "petsAllowed": true
   }
   </script>
 </head>
@@ -120,6 +122,7 @@
               <span class="chip">Aire acondicionado</span>
               <span class="chip">Desayuno incluido</span>
               <span class="chip">Parqueadero cubierto</span>
+              <span class="chip">Pet friendly</span>
             </div>
           </div>
           <form class="reserva" id="form-reserva" aria-labelledby="t-reserva" novalidate>
@@ -285,7 +288,7 @@
       <div class="contenedor">
         <p class="eyebrow">Servicios y comodidades</p>
         <h2 class="titulo-seccion">Disfruta tu estadía</h2>
-        <p class="bajada">Comodidades para relajarte y detalles para celebrar. El pasadía y las decoraciones tienen costo adicional.</p>
+        <p class="bajada">Comodidades para relajarte y detalles para celebrar. Wifi gratis, parqueadero incluido y somos pet friendly. El pasadía y las decoraciones tienen costo adicional.</p>
         <div class="rejilla rejilla--4">
           <div class="ventaja">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5a2 2 0 0 1 4 0M14 13V5a2 2 0 0 1 4 0"/><path d="M3 16c2 0 2-1.5 4.5-1.5S10 16 12 16s2-1.5 4.5-1.5S19 16 21 16"/><path d="M3 20c2 0 2-1.5 4.5-1.5S10 20 12 20s2-1.5 4.5-1.5S19 20 21 20"/></svg>
@@ -305,7 +308,7 @@
           <div class="ventaja">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 17V7h3.5a3 3 0 0 1 0 6H10"/></svg>
             <h3>Parqueadero cubierto</h3>
-            <p>Tu vehículo bajo techo y dentro del hotel.</p>
+            <p>Tu vehículo bajo techo y dentro del hotel, incluido con tu reserva.</p>
           </div>
           <div class="ventaja">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/></svg>
@@ -357,20 +360,7 @@
         </div>
         <div class="notas">
           <p>Temporada alta: puentes festivos, Semana Santa, semana de receso, diciembre y enero.</p>
-          <p>Precios por noche en pesos colombianos (COP), IVA incluido.</p>
-        </div>
-
-        <div class="calc" id="calculadora" hidden>
-          <h3>Calcula tu estadía</h3>
-          <div class="campos">
-            <div class="campo"><label for="c-personas">Personas</label><select id="c-personas"><option value="p2">2</option><option value="p3">3</option><option value="p4">4</option></select></div>
-            <div class="campo"><label for="c-clima">Clima</label><select id="c-clima"><option value="ventilador">Ventilador</option><option value="aire">Aire acondicionado</option></select></div>
-            <div class="campo"><label for="c-temporada">Temporada</label><select id="c-temporada"><option value="baja">Baja</option><option value="alta">Alta</option></select></div>
-            <div class="campo"><label for="c-noches">Noches</label><input id="c-noches" type="number" min="1" max="30" value="1"></div>
-            <div class="campo"><label for="c-extra">Decoración</label><select id="c-extra"><option value="">Sin decoración</option><option value="romantica">Romántica</option><option value="cumple">Cumpleaños</option></select></div>
-          </div>
-          <output class="calc-total"></output>
-          <a class="btn btn--wa" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="calculadora">Enviar por WhatsApp</a>
+          <p>Precios por noche en pesos colombianos (COP). No incluyen impuestos; te confirmamos el valor total al reservar.</p>
         </div>
 
         <h3 class="sub-titulo">Servicios adicionales</h3>
@@ -384,7 +374,7 @@
         </div>
         <div class="pago">
           <h3>Reserva y medios de pago</h3>
-          <ul><li>Anticipo del 50% para garantizar la reserva.</li><li>El saldo se paga al llegar.</li></ul>
+          <ul><li>Anticipo del 50% para garantizar la reserva.</li><li>El saldo se paga al llegar.</li><li>Cancelación sin cargo hasta 7 días antes de tu llegada.</li></ul>
           <div class="medios"><span>Bancolombia</span><span>Nequi</span><span>Daviplata</span><span>Tarjetas · PSE</span></div>
           <a class="btn btn--primario" href="https://engine.lobbypms.com/hotel-boutique-martin-s" target="_blank" rel="noopener noreferrer" data-evento="reservar_lobby" data-destino="tarifas">Reservar en línea</a>
         </div>
@@ -401,7 +391,7 @@
           <div class="faq">
             <details>
               <summary>¿El desayuno está incluido?</summary>
-              <p>Sí, todas las tarifas de habitación incluyen desayuno.</p>
+              <p>Sí, todas nuestras reservas incluyen el desayuno.</p>
             </details>
             <details>
               <summary>¿Cómo hago mi reserva?</summary>
@@ -412,12 +402,23 @@
               <p>El ingreso (check-in) es desde las 3:00 p.m. y la salida (check-out), hasta las 12:00 m. Si necesitas llegar antes o salir más tarde, escríbenos y revisamos la disponibilidad.</p>
             </details>
             <details>
-              <summary>¿Puedo cancelar o cambiar la fecha de mi reserva?</summary>
-              <p>Sí, avisándonos con al menos 8 días de anticipación a tu llegada: el valor pagado queda abonado y trasladamos tu reserva a otra fecha. No hacemos devolución de dinero.</p>
+              <summary>¿Cuál es la política de cancelación?</summary>
+              <p>Al pagar el anticipo aceptas estas condiciones:</p>
+              <ul>
+                <li>Con 7 días o más antes de tu llegada: sin cargo.</li>
+                <li>Con menos de 7 días: cargo del 50% del total de la estadía.</li>
+                <li>Con 2 días o menos: sin reembolso.</li>
+                <li>Si no llegas sin avisar (no show): sin reembolso.</li>
+              </ul>
+              <p>En reservas de más de 3 habitaciones o de larga estadía, la cancelación es sin cargo hasta un mes antes del check-in; después se cobra el 50% del total de la reserva.</p>
+            </details>
+            <details>
+              <summary>¿Puedo llevar a mi mascota?</summary>
+              <p>Sí, somos pet friendly: tu mascota es bienvenida. Cuéntanos al reservar que viaja contigo para tenerlo listo.</p>
             </details>
             <details>
               <summary>¿Tienen parqueadero?</summary>
-              <p>Sí, contamos con parqueadero cubierto dentro del hotel. Para consultar cupo, escríbenos por WhatsApp antes de tu llegada.</p>
+              <p>Sí, el parqueadero cubierto dentro del hotel está incluido con tu reserva.</p>
             </details>
             <details>
               <summary>¿Cuándo aplica la temporada alta?</summary>
@@ -446,8 +447,9 @@
             <ul>
               <li><strong>Reserva:</strong> anticipo del 50% para garantizar; saldo a la llegada.</li>
               <li><strong>Horarios:</strong> ingreso (check-in) desde las 3:00 p.m. y salida (check-out) hasta las 12:00 m. Si necesitas otro horario, consúltanos.</li>
-              <li><strong>Cancelaciones:</strong> avísanos con al menos 8 días de anticipación y trasladamos tu reserva a otra fecha. No hacemos devolución de dinero.</li>
-              <li><strong>Niños, mascotas y visitantes:</strong> si viajas con niños o mascotas, o quieres recibir visitantes, consúltanos antes de reservar.</li>
+              <li><strong>Cancelaciones:</strong> sin cargo hasta 7 días antes de tu llegada; después, cargo del 50% de la estadía. Con 2 días o menos, o si no llegas, no hay reembolso.</li>
+              <li><strong>Mascotas:</strong> somos pet friendly, tu mascota es bienvenida. Cuéntanos al reservar que viene contigo.</li>
+              <li><strong>Niños y visitantes:</strong> si viajas con niños o quieres recibir visitantes, consúltanos antes de reservar.</li>
             </ul>
             <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20mi%20reserva" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="preguntas">Preguntar por WhatsApp</a>
           </aside>

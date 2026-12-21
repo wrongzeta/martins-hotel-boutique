@@ -43,9 +43,9 @@ Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (p
 ### Estadía y políticas
 - [x] Hora de entrada y de salida: check-in 3:00 p.m. y check-out 12:00 m. (confirmado 21-dic).
 - [ ] ¿Se permite entrada temprana o salida tarde, y con qué costo?
-- [x] Cancelación (nota de voz 18-dic): con mínimo 8 días de anticipación se traslada la reserva a otra fecha; no hay devolución de dinero. Confirmar qué pasa si se cancela con menos de 8 días.
+- [x] Cancelación (política oficial de Lobby, 21-dic): sin cargo con 7 días o más; menos de 7 días, 50% de la estadía; 2 días o menos y no show, sin reembolso; grupos de más de 3 habitaciones o larga estadía, sin cargo hasta un mes antes. Reemplaza lo de la nota de voz del 18-dic.
 - [ ] Niños: desde qué edad pagan y cuánto. ¿Cuna disponible?
-- [ ] Mascotas: ¿se aceptan? Tamaño, costo y condiciones.
+- [x] Mascotas: pet friendly (21-dic).
 - [ ] Visitantes: ¿se permiten? ¿Pagan pasadía?
 - [ ] Horario de la piscina y del bar.
 
@@ -54,12 +54,13 @@ Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (p
 - [ ] Qué habitaciones tienen ventilador y cuáles aire acondicionado (la Pareja y la Familiar, ¿solo con aire?).
 - [ ] Tarifa para 1 persona (el formulario permite elegir 1 huésped).
 - [ ] Tarifas 2027 y fechas exactas de temporada alta 2027.
-- [ ] Confirmar que los precios incluyen IVA.
+- [x] IVA: las tarifas no incluyen impuestos (21-dic). En la página solo se dice eso, sin porcentaje; el detalle se da al reservar.
 
 ### Servicios
 - [ ] Qué incluye el desayuno y en qué horario se sirve.
 - [ ] Wifi, TV, nevera o minibar, agua caliente, toallas de piscina, recepción 24 horas: cuáles sí.
-- [ ] Parqueadero: número de cupos, costo, ¿reciben motos?
+- [x] Parqueadero incluido con la reserva (21-dic).
+- [ ] Parqueadero: número de cupos, ¿reciben motos?
 - [ ] Pasadía: días y horario, y si el almuerzo a la carta se paga aparte.
 
 ### Reservas y pagos
@@ -86,12 +87,23 @@ Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (p
 Basadas en lo que publican otros hoteles de Girardot, Flandes y Melgar. No se publican hasta que el propietario las apruebe.
 
 - [ ] Reprogramación: una vez, sujeta a disponibilidad; si la nueva fecha es de temporada alta se paga la diferencia.
-- [ ] No llegada sin aviso: se pierde el anticipo.
+- [x] No llegada sin aviso: sin reembolso (política oficial).
 - [ ] Niños: menores de 4 años no pagan compartiendo cama; desde los 4 años pagan como persona adicional.
 - [ ] Menores de edad: ingreso con documento del menor y de los padres o acudiente; código de conducta contra la ESCNNA publicado.
 - [ ] Piscina: menores siempre con un adulto; horario por definir.
-- [ ] Mascotas: definir si se aceptan, tamaño y costo.
+- [x] Mascotas: pet friendly. Faltan condiciones (ver sección 3).
 - [ ] Visitantes: pagan pasadía.
 - [ ] Salida tarde: según disponibilidad y con costo.
 - [ ] No fumar dentro de las habitaciones.
 - [ ] Revisión con asesor: política de no devolución frente al derecho de retracto en reservas en línea.
+
+## 5. Se confirman por chat al reservar
+
+Reprogramación en vez de cancelación, condiciones para mascotas (costo, tamaño, piscina y bar) e impuestos del pasadía y las decoraciones. No se publican en la página.
+
+## 6. Ajustes en Lobby (motor de reservas)
+
+- [ ] En **Información general → Servicios del hotel**, marcar también Piscina, Bar, Pet friendly y Desayuno (hoy solo están Wifi, Parqueadero y Aire acondicionado). Lobby usa estos datos en Google Hotels.
+- [ ] **Url de preguntas frecuentes**: poner la dirección del sitio terminada en `#preguntas` cuando esté el dominio definitivo.
+- [ ] **Código de seguimiento**: poner el mismo ID de Google Analytics del sitio para medir las reservas completas.
+- [ ] Revisar **Google Hotels** para activar los enlaces gratuitos de reserva.
