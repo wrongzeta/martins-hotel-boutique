@@ -13,7 +13,7 @@ const destinos = {
   'Baño privado': '#habitaciones',
   'Zona social': '.galeria--dia figure:nth-child(2)',
   'Pasadía': '.serv:nth-child(1)',
-  'Decoraciones': '.faq details:nth-of-type(10)',
+  'Decoraciones': '.faq details:nth-of-type(11)',
   'Pet friendly': '.faq details:nth-of-type(5)'
 };
 

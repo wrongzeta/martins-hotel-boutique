@@ -44,8 +44,9 @@ Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (p
 - [x] Hora de entrada y de salida: check-in 3:00 p.m. y check-out 12:00 m. (confirmado 21-dic).
 - [ ] ¿Se permite entrada temprana o salida tarde, y con qué costo?
 - [x] Cancelación (política oficial de Lobby, 21-dic): sin cargo con 7 días o más; menos de 7 días, 50% de la estadía; 2 días o menos y no show, sin reembolso; grupos de más de 3 habitaciones o larga estadía, sin cargo hasta un mes antes. Reemplaza lo de la nota de voz del 18-dic.
-- [ ] Niños: desde qué edad pagan y cuánto. ¿Cuna disponible?
-- [x] Mascotas: pet friendly (21-dic).
+- [x] Niños: los mayores de 3 años cuentan como persona para la ocupación (21-dic).
+- [ ] ¿Cuna disponible?
+- [x] Mascotas: pet friendly con tarifa adicional que se informa al reservar (21-dic).
 - [ ] Visitantes: ¿se permiten? ¿Pagan pasadía?
 - [ ] Horario de la piscina y del bar.
 
@@ -88,7 +89,7 @@ Basadas en lo que publican otros hoteles de Girardot, Flandes y Melgar. No se pu
 
 - [ ] Reprogramación: una vez, sujeta a disponibilidad; si la nueva fecha es de temporada alta se paga la diferencia.
 - [x] No llegada sin aviso: sin reembolso (política oficial).
-- [ ] Niños: menores de 4 años no pagan compartiendo cama; desde los 4 años pagan como persona adicional.
+- [x] Niños: definido por el propietario (mayores de 3 años cuentan como persona).
 - [ ] Menores de edad: ingreso con documento del menor y de los padres o acudiente; código de conducta contra la ESCNNA publicado.
 - [ ] Piscina: menores siempre con un adulto; horario por definir.
 - [x] Mascotas: pet friendly. Faltan condiciones (ver sección 3).
