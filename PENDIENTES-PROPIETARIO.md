@@ -41,7 +41,7 @@ Recibidas el 19-dic-2026: 13 fotos de día de la terraza, la piscina y el bar (p
 ## 3. Información del hotel
 
 ### Estadía y políticas
-- [x] Hora de entrada y de salida: "al mediodía" (nota de voz 18-dic). Confirmar hora exacta de ingreso (¿12:00 m. o 1:00 p.m.?).
+- [x] Hora de entrada y de salida: check-in 3:00 p.m. y check-out 12:00 m. (confirmado 21-dic).
 - [ ] ¿Se permite entrada temprana o salida tarde, y con qué costo?
 - [x] Cancelación (nota de voz 18-dic): con mínimo 8 días de anticipación se traslada la reserva a otra fecha; no hay devolución de dinero. Confirmar qué pasa si se cancela con menos de 8 días.
 - [ ] Niños: desde qué edad pagan y cuánto. ¿Cuna disponible?
