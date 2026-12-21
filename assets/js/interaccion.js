@@ -95,3 +95,64 @@ const observador = new IntersectionObserver((entradas) => {
 }, { rootMargin: '-40% 0px -55% 0px' });
 
 $$('main > section[id]').forEach((seccion) => observador.observe(seccion));
+/* ---------- Video de recorrido ---------- */
+const recorrido = $('.recorrido');
+
+if (recorrido) {
+  const video = recorrido.querySelector('video');
+  const marco = recorrido.querySelector('.recorrido-video');
+  const play = recorrido.querySelector('.recorrido-play');
+  const paradas = [...recorrido.querySelectorAll('.capitulos button')];
+  let medido = false;
+
+  const saltarA = (t) => {
+    if (video.readyState >= 1) video.currentTime = t;
+    else video.addEventListener('loadedmetadata', () => { video.currentTime = t; }, { once: true });
+  };
+
+  const reproducir = () => {
+    video.controls = true;
+    play.hidden = true;
+    video.play().catch(() => { play.hidden = false; });
+  };
+
+  // Con JavaScript se usa el botón propio; sin él quedan los controles nativos
+  video.controls = false;
+  play.hidden = false;
+  play.addEventListener('click', reproducir);
+
+  video.addEventListener('play', () => {
+    marco.classList.add('reproduciendo');
+    if (!medido && typeof window.gtag === 'function') {
+      window.gtag('event', 'ver_video', { destino: 'recorrido_terraza' });
+      medido = true;
+    }
+  });
+
+  video.addEventListener('ended', () => {
+    marco.classList.remove('reproduciendo');
+    video.controls = false;
+    play.querySelector('span').textContent = 'Ver de nuevo';
+    play.hidden = false;
+  });
+
+  video.addEventListener('timeupdate', () => {
+    const t = video.currentTime;
+    const activa = paradas.findLast((b) => Number(b.dataset.t) <= t + 0.25);
+    paradas.forEach((b) => {
+      if (b === activa && video.played.length > 0) b.setAttribute('aria-current', 'true');
+      else b.removeAttribute('aria-current');
+    });
+  });
+
+  paradas.forEach((boton) => {
+    boton.addEventListener('click', () => {
+      saltarA(Number(boton.dataset.t));
+      reproducir();
+      const r = marco.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) {
+        marco.scrollIntoView({ behavior: sinMovimiento ? 'auto' : 'smooth', block: 'center' });
+      }
+    });
+  });
+}

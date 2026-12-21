@@ -251,13 +251,29 @@
           </figure>
         </div>
         <div class="recorrido">
-          <div>
+          <div class="recorrido-texto">
+            <p class="eyebrow">Video · 1:10</p>
             <h3 class="sub-titulo">Recorre la terraza</h3>
-            <p class="bajada">Un minuto por la piscina, la zona social y el bar, tal como los vas a encontrar.</p>
+            <p class="bajada">Un minuto por la zona social, el bar y la piscina, tal como los vas a encontrar. Toca una parada para saltar a esa parte.</p>
+            <ol class="capitulos" aria-label="Paradas del video">
+              <li><button type="button" data-t="0"><span>0:00</span>Zona social</button></li>
+              <li><button type="button" data-t="8"><span>0:08</span>Bar</button></li>
+              <li><button type="button" data-t="18"><span>0:18</span>Piscina con mural</button></li>
+              <li><button type="button" data-t="44"><span>0:44</span>Sombrillas y vista</button></li>
+              <li><button type="button" data-t="60"><span>1:00</span>Terraza y asoleadoras</button></li>
+            </ol>
+            <a class="btn btn--wa" href="https://wa.me/573105582705?text=Hola%2C%20vi%20el%20video%20de%20la%20terraza%20y%20quiero%20consultar%20disponibilidad" target="_blank" rel="noopener noreferrer" data-evento="contacto_whatsapp" data-destino="video">Consultar disponibilidad</a>
           </div>
-          <video controls playsinline preload="none" poster="./assets/img/recorrido-poster.jpg" width="480" height="860" aria-label="Video recorrido por la terraza del hotel: piscina, zona social y bar">
-            <source src="./assets/video/recorrido-terraza.mp4" type="video/mp4">
-          </video>
+          <figure class="recorrido-video">
+            <video controls playsinline preload="none" poster="./assets/img/recorrido-poster.jpg" width="480" height="860" aria-label="Video recorrido por la terraza del hotel: zona social, bar y piscina">
+              <source src="./assets/video/recorrido-terraza.mp4" type="video/mp4">
+            </video>
+            <button class="recorrido-play" type="button" aria-label="Reproducir el recorrido por la terraza" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              <span>Ver recorrido</span>
+            </button>
+            <span class="recorrido-duracion" aria-hidden="true">1:10</span>
+          </figure>
         </div>
       </div>
     </section>
