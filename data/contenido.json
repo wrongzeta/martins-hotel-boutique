@@ -1,6 +1,6 @@
 {
   "aviso": {
-    "activo": false,
+    "activo": true,
     "texto": "Reserva tu fin de año con nosotros."
   },
   "tarifas": {
